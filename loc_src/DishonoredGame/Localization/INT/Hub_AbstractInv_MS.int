@@ -1,0 +1,10 @@
+[BP_Piero_ArcPylon2_AbsItm DisAbstractItem]
+m_ItemName="Prototype Blueprints"
+m_PluralItemName=""
+m_Description="These seem to be the blueprints for an Arc Pylon, but beyond that they are too technical to decipher.\n"
+
+[BP_Piero_ArcPylon_AbsItm DisAbstractItem]
+m_ItemName="Piero's Arc Pylon Blueprints"
+m_PluralItemName=""
+m_Description="These blueprints contain the sequencing Piero needs to complete his experimental enhanced arc pylon."
+

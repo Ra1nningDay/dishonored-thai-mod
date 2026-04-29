@@ -1,0 +1,275 @@
+[AbstractInv_Graphs.AG_Bridge_Sokolov DisAbstractItemAudioLog]
+m_ItemName="Sokolov's Observations on Test Subject 312"
+m_PluralItemName=""
+m_Description="Sokolov records the results of his research and experimentation on a human test subject, a woman seized by the City Watch and now imprisoned in Sokolov's house."
+
+[AbstractInv_Graphs.AG_Brothel_SlackJaw DisAbstractItemAudioLog]
+m_ItemName="Crowley's Last Message"
+m_PluralItemName=""
+m_Description="Slackjaw, it's me, Crowley. I'm makin' this in case I don't make it back. You was right, there is someone wants you dead. Wants to take over the distillery - the whole Bottle Street Gang. And you'll never believe who is it neither. At first I didn't - that's why it taken me so long. I wanted to be sure and whatnot. And now I am. Absolute sure. Here's the name. It's - hey - what's tha-?! Ahh! No! Nooooooo - ahhhhh! (Sounds of violence that cut off abruptly.)"
+
+[AbstractInv_Graphs.AG_DaudRegentDead DisAbstractItemAudioLog]
+m_ItemName="Thoughts on the Lord Regent's Death"
+m_PluralItemName=""
+m_Description="Daud comments on the fate of the Lord Regent."
+
+[AbstractInv_Graphs.AG_DaudRegentLives DisAbstractItemAudioLog]
+m_ItemName="Thoughts on the Lord Regent's Fall"
+m_PluralItemName=""
+m_Description="Daud comments on the fate of the Lord Regent."
+
+[AbstractInv_Graphs.AG_Galvani_RatSpeculation DisAbstractItemAudioLog]
+m_ItemName="Galvani's Speculation"
+m_PluralItemName=""
+m_Description="Galvani speculates on the origin of the plague rats."
+
+[AbstractInv_Graphs.AG_Ovrsr_AssInterrogation DisAbstractItemAudioLog]
+m_ItemName="Whaler Assassin Interrogation"
+m_PluralItemName=""
+m_Description="The Overseers capture a mysterious masked figure and try to figure out his motivations and identity."
+
+[AbstractInv_Graphs.AG_Ovrsr_CampbellComplains DisAbstractItemAudioLog]
+m_ItemName="Campbell's Lamentation"
+m_PluralItemName=""
+m_Description="Campbell ruminates over recent events, including Corvo's escape from Coldridge Prison."
+
+[AbstractInv_Graphs.AG_Ovrsr_MusicBoxSpec DisAbstractItemAudioLog]
+m_ItemName="Overseer Music Boxes"
+m_PluralItemName=""
+m_Description="An Overseer considers the effectiveness of the Music Box device and ponders the ramifications of its use."
+
+[AbstractInv_Graphs.AG_PrsnInterrogator_1 DisAbstractItemAudioLog]
+m_ItemName="Interrogation of the Royal Protector"
+m_PluralItemName=""
+m_Description=""
+
+[AbstractInv_Graphs.AG_Pub01a_Havelock DisAbstractItemAudioLog]
+m_ItemName="Havelock's Log: Entry One"
+m_PluralItemName=""
+m_Description="The first of Havelock's military journals chronicling the Loyalist campaign."
+
+[AbstractInv_Graphs.AG_Pub01a_Pendleton DisAbstractItemAudioLog]
+m_ItemName="Pendleton's Arrival"
+m_PluralItemName=""
+m_Description="Lord Pendleton arrives at the Hound Pits Pub."
+
+[AbstractInv_Graphs.AG_Pub01a_Piero DisAbstractItemAudioLog]
+m_ItemName="Piero Considers Life Energy"
+m_PluralItemName=""
+m_Description="Piero considers that whales may not be the only source of high energy fluids."
+
+[AbstractInv_Graphs.AG_Pub01b_Callista DisAbstractItemAudioLog]
+m_ItemName="Callista Prepares a Lesson Plan"
+m_PluralItemName=""
+m_Description="Callista prepares for teaching a new pupil."
+
+[AbstractInv_Graphs.AG_Pub01b_Havelock DisAbstractItemAudioLog]
+m_ItemName="Havelock's Log: Entry Two"
+m_PluralItemName=""
+m_Description="The second of Havelock's military journals chronicling the Loyalist campaign."
+
+[AbstractInv_Graphs.AG_Pub01b_Pendleton DisAbstractItemAudioLog]
+m_ItemName="Lord Pendleton Memoirs: Chapter 27"
+m_PluralItemName=""
+m_Description="Lord Pendleton records the story of his life."
+
+[AbstractInv_Graphs.AG_Pub01b_Piero DisAbstractItemAudioLog]
+m_ItemName="Piero's Speculation on the Spirit"
+m_PluralItemName=""
+m_Description="Piero begins crossing the boundaries of mechanical and organic function."
+
+[AbstractInv_Graphs.AG_Pub02a_Havelock DisAbstractItemAudioLog]
+m_ItemName="Havelock's Log: Entry Three"
+m_PluralItemName=""
+m_Description="The third of Havelock's military journals chronicling the Loyalist campaign."
+
+[AbstractInv_Graphs.AG_Pub02a_Pendleton DisAbstractItemAudioLog]
+m_ItemName="Lord Pendleton Memoirs: Chapter 28"
+m_PluralItemName=""
+m_Description="Lord Pendleton records the story of his life."
+
+[AbstractInv_Graphs.AG_Pub02a_Piero DisAbstractItemAudioLog]
+m_ItemName="Piero's Dark Dreams"
+m_PluralItemName=""
+m_Description="Piero is haunted in his dreams, which bring him both inspiration and troubling visions."
+
+[AbstractInv_Graphs.AG_Pub02b_Callista DisAbstractItemAudioLog]
+m_ItemName="Callista's Letter"
+m_PluralItemName=""
+m_Description="Callista records a letter to her uncle, Geoff Curnow."
+
+[AbstractInv_Graphs.AG_Pub02b_Callista_CurnowDead DisAbstractItemAudioLog]
+m_ItemName="Callista Remembers her Uncle."
+m_PluralItemName=""
+m_Description="Callista recalls fond memories of her uncle, Geoff Curnow."
+
+[AbstractInv_Graphs.AG_Pub02b_Pendleton DisAbstractItemAudioLog]
+m_ItemName="Lord Pendleton Memoirs: Chapter 32"
+m_PluralItemName=""
+m_Description="Lord Pendleton records the story of his life."
+
+[AbstractInv_Graphs.AG_Pub02b_Piero DisAbstractItemAudioLog]
+m_ItemName="Piero Notes Anomalies"
+m_PluralItemName=""
+m_Description="Piero's experiments reveal that there may be more to the Hound Pits than he knows."
+
+[AbstractInv_Graphs.AG_Pub02b_Samuel DisAbstractItemAudioLog]
+m_ItemName="Samuel Finds an Audiograph"
+m_PluralItemName=""
+m_Description="Samuel recovers an abandoned audiograph to record his throughts."
+
+[AbstractInv_Graphs.AG_Pub03a_Callista DisAbstractItemAudioLog]
+m_ItemName="Callista Talking in her Sleep"
+m_PluralItemName=""
+m_Description="Emily makes a recording of the things Callista says in her sleep."
+
+[AbstractInv_Graphs.AG_Pub03a_Pendleton DisAbstractItemAudioLog]
+m_ItemName="Pendleton Reflects on Family"
+m_PluralItemName=""
+m_Description="Lord Pendleton thinks aloud about the death of his brothers and the future of Lady Emily."
+
+[AbstractInv_Graphs.AG_Pub03a_Piero DisAbstractItemAudioLog]
+m_ItemName="Piero Learns of Sokolov"
+m_PluralItemName=""
+m_Description="Piero learns that his most bitter rival will soon be joining the Loyalists."
+
+[AbstractInv_Graphs.AG_Pub04a_Callista DisAbstractItemAudioLog]
+m_ItemName="Callista's Progress Report"
+m_PluralItemName=""
+m_Description="Callista records a report on the training of Lady Emily."
+
+[AbstractInv_Graphs.AG_Pub04a_Havelock DisAbstractItemAudioLog]
+m_ItemName="Havelock's Log: Entry Four"
+m_PluralItemName=""
+m_Description="The fourth of Havelock's military journals chronicling the Loyalist campaign."
+
+[AbstractInv_Graphs.AG_Pub04a_Pendleton DisAbstractItemAudioLog]
+m_ItemName="Lord Pendleton Memoirs: Chapter 41"
+m_PluralItemName=""
+m_Description="Lord Pendleton records the story of his life."
+
+[AbstractInv_Graphs.AG_Pub04a_Piero DisAbstractItemAudioLog]
+m_ItemName="Piero's Thoughts on Sokolov"
+m_PluralItemName=""
+m_Description="Piero speaks of his frustrations with his rival, Anton Sokolov."
+
+[AbstractInv_Graphs.AG_Pub04b_Emily DisAbstractItemAudioLog]
+m_ItemName="Emily's Lessons"
+m_PluralItemName=""
+m_Description="Emily records her lessons."
+
+[AbstractInv_Graphs.AG_Pub04b_Pendleton DisAbstractItemAudioLog]
+m_ItemName="Pendleton Worries over a Duel"
+m_PluralItemName=""
+m_Description="Lord Pendleton tries to devise a way out of a trap, a duel that may well lead to his death."
+
+[AbstractInv_Graphs.AG_Pub04b_Piero DisAbstractItemAudioLog]
+m_ItemName="Piero Fantasizes"
+m_PluralItemName=""
+m_Description="Piero soothes himself by drafting a eulogy for his rival."
+
+[AbstractInv_Graphs.AG_Pub04b_Samuel DisAbstractItemAudioLog]
+m_ItemName="Samuel Starts a Log"
+m_PluralItemName=""
+m_Description="Samuel decides to record a captain's log chronicling his voyages."
+
+[AbstractInv_Graphs.AG_Pub05a_Callista DisAbstractItemAudioLog]
+m_ItemName="Callista Talks about Emily"
+m_PluralItemName=""
+m_Description="Callista reports on the challenges of being in charge of Lady Emily."
+
+[AbstractInv_Graphs.AG_Pub05a_Emily DisAbstractItemAudioLog]
+m_ItemName="Emily Complains about School"
+m_PluralItemName=""
+m_Description="Emily vents her frustrations with Callista's teaching style."
+
+[AbstractInv_Graphs.AG_Pub05a_Piero DisAbstractItemAudioLog]
+m_ItemName="Piero's Arc Pylon"
+m_PluralItemName=""
+m_Description="Piero struggles with the design of a powerful new version of the Arc Pylon."
+
+[AbstractInv_Graphs.AG_Pub05b_Pendleton DisAbstractItemAudioLog]
+m_ItemName="Pendleton Shows Signs of Strain"
+m_PluralItemName=""
+m_Description="Lord Pendleton snaps at his servant while attempting to record another chapter of his life story."
+
+[AbstractInv_Graphs.AG_Pub05b_Samuel DisAbstractItemAudioLog]
+m_ItemName="Samuel's Pride in his Role"
+m_PluralItemName=""
+m_Description="Samuel reflects on the role he has played in shaping a new age for the Empire."
+
+[AbstractInv_Graphs.AG_Pub05bHC_Samuel DisAbstractItemAudioLog]
+m_ItemName="Samuel Laments His Work"
+m_PluralItemName=""
+m_Description="Samuel tries to clear his conscience over the role he plays in so many deaths."
+
+[AbstractInv_Graphs.AG_Pub06a_Emily DisAbstractItemAudioLog]
+m_ItemName="Emily Tells a Tale"
+m_PluralItemName=""
+m_Description="Emily recalls some events from her time at the Golden Cat."
+
+[AbstractInv_Graphs.AG_Pub06a_Pendleton DisAbstractItemAudioLog]
+m_ItemName="Pendleton Considers the Future"
+m_PluralItemName=""
+m_Description="Lord Pendleton understands that difficult times are just beginning."
+
+[AbstractInv_Graphs.AG_Pub06a_Piero DisAbstractItemAudioLog]
+m_ItemName="Piero Speculates on His Future"
+m_PluralItemName=""
+m_Description="Piero sees a path to a brilliant future."
+
+[AbstractInv_Graphs.AG_Pub06aHC_Piero DisAbstractItemAudioLog]
+m_ItemName="Piero Questions His Future"
+m_PluralItemName=""
+m_Description="Piero sees that things have reached a point of no return, and he faces an uncertain future."
+
+[AbstractInv_Graphs.AG_Pub07_Havelock DisAbstractItemAudioLog]
+m_ItemName="Havelock's Log: Entry Five"
+m_PluralItemName=""
+m_Description="The fifth of Havelock's military journals chronicling the Loyalist campaign."
+
+[AbstractInv_Graphs.AG_Pub07a_Callista_CurnowAlive DisAbstractItemAudioLog]
+m_ItemName="Callista's Plea"
+m_PluralItemName=""
+m_Description="Callista records a note asking for help recovering Emily from the Loyalists."
+
+[AbstractInv_Graphs.AG_Pub07a_Callista_CurnowDead DisAbstractItemAudioLog]
+m_ItemName="Callista's Final Words"
+m_PluralItemName=""
+m_Description="Callista records a note asking for help recovering Emily from the Loyalists."
+
+[AbstractInv_Graphs.AG_Pub07a_Pendleton DisAbstractItemAudioLog]
+m_ItemName="Pendleton Embraces the Future"
+m_PluralItemName=""
+m_Description="Lord Pendleton finally sees that his power is assured, and prepares for a move back to a life of luxury."
+
+[AbstractInv_Graphs.AG_Pub07a_Piero_HC DisAbstractItemAudioLog]
+m_ItemName="Piero Feels Used"
+m_PluralItemName=""
+m_Description="Piero realizes that he was used by the Loyalists, and that his days are numbered."
+
+[AbstractInv_Graphs.AG_Pub07a_Piero_LC_SokolovAlive DisAbstractItemAudioLog]
+m_ItemName="Piero Finds a New Ally"
+m_PluralItemName=""
+m_Description="In using Piero and Sokolov, the Loyalists have inadvertently created a bond between the brilliant pair. Together they plan to work wonders."
+
+[AbstractInv_Graphs.AG_Pub07a_Samuel DisAbstractItemAudioLog]
+m_ItemName="Samuel Stays Wary"
+m_PluralItemName=""
+m_Description="Samuel is uneasy over the recent turn of events and decides to play it safe."
+
+[AbstractInv_Graphs.AG_Tower_Confession DisAbstractItemAudioLog]
+m_ItemName="The Lord Regent's Confession"
+m_PluralItemName=""
+m_Description="The Lord Regent, Hiram Burrows, is conflicted over his "Poverty Eradication Plan" and the way it backfired."
+
+[AbstractInv_Graphs.AG_Tower_Empress DisAbstractItemAudioLog]
+m_ItemName="Letter to Emily from the Empress"
+m_PluralItemName=""
+m_Description="The Empress records a message for her daughter Emily, talking of Corvo and dark times."
+
+[AbstractInv_Graphs.AG_Tower_EmpressToCorvo DisAbstractItemAudioLog]
+m_ItemName="Letter to Corvo from the Empress"
+m_PluralItemName=""
+m_Description="The Empress records a letter to Corvo while he is away."
+

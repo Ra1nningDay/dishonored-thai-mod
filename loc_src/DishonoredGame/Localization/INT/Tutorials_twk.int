@@ -1,0 +1,238 @@
+[Tweaks.AdrenalineTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage="Deprecated tuto, please don't use it!"
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.AdrenalineTutorial_PickUp:DisTweaks_Interactable_PickupBase_102 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.AssassinationChokeTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage="`GBA_Journal` Read the takedown tutorial"
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.AssassinationChokeTutorial_PickUp:DisTweaks_Interactable_PickupBase_103 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.AwarenessTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage="Deprecated tuto, please don't use it!"
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.AwarenessTutorial_PickUp:DisTweaks_Interactable_PickupBase_104 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.BlinkTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage="`GBA_Journal` Read the Blink tutorial"
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.BlinkTutorial_PickUp:DisTweaks_Interactable_PickupBase_105 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.CombatTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage=""
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.CombatTutorial_PickUp:DisTweaks_Interactable_PickupBase_106 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.CraftsmanTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage="`GBA_Journal` Read the craftsman tutorial"
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.CraftsmanTutorial_PickUp:DisTweaks_Interactable_PickupBase_107 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.DropDownTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage="`GBA_Journal` Read the drop assassination tutorial"
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.DropDownTutorial_PickUp:DisTweaks_Interactable_PickupBase_108 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.ElixirTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage="Deprecated tuto, please don't use it!"
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.ElixirTutorial_PickUp:DisTweaks_Interactable_PickupBase_109 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.FloorSoundTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage="Deprecated tuto, please don't use it!"
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.FloorSoundTutorial_PickUp:DisTweaks_Interactable_PickupBase_110 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.HeartTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage="`GBA_Journal` Read the heart tutorial"
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.HeartTutorial_PickUp:DisTweaks_Interactable_PickupBase_27 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.JournalTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage="`GBA_Journal` Read the journal tutorial"
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.JournalTutorial_PickUp:DisTweaks_Interactable_PickupBase_111 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.LeanTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage="`GBA_Journal` Read the lean tutorial"
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.LeanTutorial_PickUp:DisTweaks_Interactable_PickupBase_112 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.LightShadowTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage="Press `GBA_Sneak` to sneak<BR/>Press `GBA_Journal` to view the Stealth Tutorial"
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.LightShadowTutorial_PickUp:DisTweaks_Interactable_PickupBase_113 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.ObjectivesTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage="`GBA_Journal` Read the heart tutorial"
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.ObjectivesTutorial_PickUp:DisTweaks_Interactable_PickupBase_114 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.RuneTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage=""
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.RuneTutorial_PickUp:DisTweaks_Interactable_PickupBase_115 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.WhaleBoneCharmTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage="Deprecated tuto, please don't use it!"
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.WhaleBoneCharmTutorial_PickUp:DisTweaks_Interactable_PickupBase_116 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Tweaks.WheelTutorial_PickUp DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage="`GBA_Journal` Read the Wheel tutorial"
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Tweaks.WheelTutorial_PickUp:DisTweaks_Interactable_PickupBase_117 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Clipboard"
+m_InteractText="`GBA_Use` Read"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+

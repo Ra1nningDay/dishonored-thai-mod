@@ -1,0 +1,1116 @@
+[coins.Coin_1_imp_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[coins.Coin_1_imp_twk:DisTweaks_Interactable_PickupBase_28 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="`i"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[coins.Coin_1_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[coins.Coin_1_twk:DisTweaks_Interactable_PickupBase_0 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="`i"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[coins.Coin_25_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[coins.Coin_25_twk:DisTweaks_Interactable_PickupBase_2 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Coin of 10"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[coins.Coin_5_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[coins.Coin_5_twk:DisTweaks_Interactable_PickupBase_1 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Coin of 5"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[coins.Ingot_100_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[coins.Ingot_100_twk:DisTweaks_Interactable_PickupBase_29 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Ingot"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_Cameo_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_Cameo_twk:DisTweaks_Interactable_PickupBase_30 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Moray Cameo"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_CigCase_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_CigCase_twk:DisTweaks_Interactable_PickupBase_31 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Moray Cigarette Case"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_FishStatue_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_FishStatue_twk:DisTweaks_Interactable_PickupBase_32 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Moray Fish Statuette"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_JBox_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_JBox_twk:DisTweaks_Interactable_PickupBase_33 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Moray Jewel Box"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_Medal_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_Medal_twk:DisTweaks_Interactable_PickupBase_34 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Moray War Medal"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_Plate_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_Plate_twk:DisTweaks_Interactable_PickupBase_35 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Moray Decor Plate"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_PocketWtch_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_PocketWtch_twk:DisTweaks_Interactable_PickupBase_4 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Moray Pocket Watch"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_Sextant_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_Sextant_twk:DisTweaks_Interactable_PickupBase_36 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Moray Sextant"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_Urn_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Moray_Urn_twk:DisTweaks_Interactable_PickupBase_37 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Moray Urn"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_Cameo_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_Cameo_twk:DisTweaks_Interactable_PickupBase_6 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Perth Cameo"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_CigCase_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_CigCase_twk:DisTweaks_Interactable_PickupBase_38 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Perth Cigarette Case"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_FishStatue_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_FishStatue_twk:DisTweaks_Interactable_PickupBase_39 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Perth Fish Statuette"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_JBox_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_JBox_twk:DisTweaks_Interactable_PickupBase_40 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Perth Jewel Box"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_Medal_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_Medal_twk:DisTweaks_Interactable_PickupBase_41 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Perth Medal"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_Plate_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_Plate_twk:DisTweaks_Interactable_PickupBase_42 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Perth Decor Plate"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_PocketWtch_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_PocketWtch_twk:DisTweaks_Interactable_PickupBase_5 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Perth Pocket Watch"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_Sextant_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_Sextant_twk:DisTweaks_Interactable_PickupBase_43 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Perth Sextant"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_Urn_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T1.Hrlm_T1_Perth_Urn_twk:DisTweaks_Interactable_PickupBase_44 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Perth Urn"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_Cameo_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_Cameo_twk:DisTweaks_Interactable_PickupBase_45 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Carmine Cameo"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_CigCase_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_CigCase_twk:DisTweaks_Interactable_PickupBase_46 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Carmine Cigarette Case"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_HoundStatue_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_HoundStatue_twk:DisTweaks_Interactable_PickupBase_47 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Carmine Hound Statuette"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_JBox_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_JBox_twk:DisTweaks_Interactable_PickupBase_48 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Carmine Jewel Box"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_Medal_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_Medal_twk:DisTweaks_Interactable_PickupBase_49 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Carmine War Medal"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_Plate_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_Plate_twk:DisTweaks_Interactable_PickupBase_50 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Carmine Decor Plate"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_PocketWtch_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_PocketWtch_twk:DisTweaks_Interactable_PickupBase_15 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Carmine Pocket Watch"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_Sextant_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_Sextant_twk:DisTweaks_Interactable_PickupBase_51 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Carmine Sextant"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_Urn_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Carmine_Urn_twk:DisTweaks_Interactable_PickupBase_52 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Carmine Urn"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_Cameo_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_Cameo_twk:DisTweaks_Interactable_PickupBase_53 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Inchmouth Cameo"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_CigCase_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_CigCase_twk:DisTweaks_Interactable_PickupBase_54 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Inchmouth Cigarette Case"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_HoundStatue_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_HoundStatue_twk:DisTweaks_Interactable_PickupBase_55 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Inchmouth Hound Statue"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_JBox_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_JBox_twk:DisTweaks_Interactable_PickupBase_56 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Inchmouth Jewel Box"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_Medal_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_Medal_twk:DisTweaks_Interactable_PickupBase_57 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Inchmouth War Medal"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_Plate_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_Plate_twk:DisTweaks_Interactable_PickupBase_58 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Inchmouth Decor Plate"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_PocketWtch_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_PocketWtch_twk:DisTweaks_Interactable_PickupBase_16 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Inchmouth Pocket Watch"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_Sextant_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_Sextant_twk:DisTweaks_Interactable_PickupBase_17 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Inchmouth Sextant"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_Urn_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T2.Hrlm_T2_Inchmouth_Urn_twk:DisTweaks_Interactable_PickupBase_59 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Inchmouth Urn"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_Cameo_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_Cameo_twk:DisTweaks_Interactable_PickupBase_60 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Boyle Cameo"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_CigCase_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_CigCase_twk:DisTweaks_Interactable_PickupBase_61 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Boyle Cigarette Case"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_Egg_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_Egg_twk:DisTweaks_Interactable_PickupBase_62 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Boyle Egg"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_JBox_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_JBox_twk:DisTweaks_Interactable_PickupBase_63 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Boyle Jewel Box"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_Medal_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_Medal_twk:DisTweaks_Interactable_PickupBase_64 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Boyle War Medal"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_Plate_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_Plate_twk:DisTweaks_Interactable_PickupBase_65 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Boyle Decor Plate"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_PocketWtch_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_PocketWtch_twk:DisTweaks_Interactable_PickupBase_20 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Boyle Pocket Watch"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_Sextant_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_Sextant_twk:DisTweaks_Interactable_PickupBase_66 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Boyle Sextant"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_Urn_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_Urn_twk:DisTweaks_Interactable_PickupBase_67 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Boyle Urn"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_WhaleStatue_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Boyle_WhaleStatue_twk:DisTweaks_Interactable_PickupBase_68 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Boyle Whale Statuette"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_Cameo_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_Cameo_twk:DisTweaks_Interactable_PickupBase_22 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Imperial Cameo"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_CigCase_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_CigCase_twk:DisTweaks_Interactable_PickupBase_69 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Imperial Cigarette Case"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_Egg_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_Egg_twk:DisTweaks_Interactable_PickupBase_70 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Imperial Egg"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_JBox_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_JBox_twk:DisTweaks_Interactable_PickupBase_71 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Imperial Jewel Box"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_Medal_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_Medal_twk:DisTweaks_Interactable_PickupBase_72 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Imperial War Medal"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_Plate_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_Plate_twk:DisTweaks_Interactable_PickupBase_73 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Imperial Decor Plate"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_PocketWtch_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_PocketWtch_twk:DisTweaks_Interactable_PickupBase_21 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Imperial Pocket Watch"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_Sextant_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_Sextant_twk:DisTweaks_Interactable_PickupBase_74 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Imperial Sextant"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_Urn_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_Urn_twk:DisTweaks_Interactable_PickupBase_75 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Imperial Urn"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_WhaleStatue_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Heirlooms.T3.Hrlm_T3_Imp_WhaleStatue_twk:DisTweaks_Interactable_PickupBase_76 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Imperial Whale Statuette"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Maps.Map_CankerMouthGulf_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Maps.Map_CankerMouthGulf_twk:DisTweaks_Interactable_PickupBase_77 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Canker Mouth Gulf Map"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Maps.Map_CapeofTeeth_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Maps.Map_CapeofTeeth_twk:DisTweaks_Interactable_PickupBase_8 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Cape of Teeth Map"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Maps.Map_Continent_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Maps.Map_Continent_twk:DisTweaks_Interactable_PickupBase_7 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Continent Pandyssa Map"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Maps.Map_NSkyStars_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Maps.Map_NSkyStars_twk:DisTweaks_Interactable_PickupBase_78 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Star Chart: Northern Skies"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Maps.Map_OldCoast_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Maps.Map_OldCoast_twk:DisTweaks_Interactable_PickupBase_79 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Old Coast Map"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Maps.Map_SiegeStarTable_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Maps.Map_SiegeStarTable_twk:DisTweaks_Interactable_PickupBase_80 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Geological Survey West Pandyssian Basin"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Maps.Map_SlaveRoutes_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Maps.Map_SlaveRoutes_twk:DisTweaks_Interactable_PickupBase_81 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Slave Routes Map"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Maps.Map_SSkyStars_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Maps.Map_SSkyStars_twk:DisTweaks_Interactable_PickupBase_11 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Star Chart: Southern Skies"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Maps.Map_WestSeas_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Maps.Map_WestSeas_twk:DisTweaks_Interactable_PickupBase_82 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Western Ocean"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Maps.Map_WhalingTerritory_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Maps.Map_WhalingTerritory_twk:DisTweaks_Interactable_PickupBase_83 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Whaling Territories Map"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Paintings.Painting_AffixSkin_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Paintings.Painting_AffixSkin_twk:DisTweaks_Interactable_PickupBase_85 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Vera Moray and the Affix of Her Skin"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Paintings.Painting_Asymmetry_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Paintings.Painting_Asymmetry_twk:DisTweaks_Interactable_PickupBase_86 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="The Spymaster's Axis of Asymmetry"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Paintings.Painting_CommutativeWeeper_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Paintings.Painting_CommutativeWeeper_twk:DisTweaks_Interactable_PickupBase_87 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="The Commutative Rats and the Weeper"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Paintings.Painting_EmpEmptySet_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Paintings.Painting_EmpEmptySet_twk:DisTweaks_Interactable_PickupBase_84 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="The Empress and the Empty Set"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Paintings.Painting_Isometry_NoBottle_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Paintings.Painting_Isometry_NoBottle_twk:DisTweaks_Interactable_PickupBase_89 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="The Isometry of High Overseer Thaddeus Campbell"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Paintings.Painting_Isometry_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Paintings.Painting_Isometry_twk:DisTweaks_Interactable_PickupBase_88 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="The Isometry of High Overseer Thaddeus Campbell"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Paintings.Painting_Obtuse_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Paintings.Painting_Obtuse_twk:DisTweaks_Interactable_PickupBase_90 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="The Obtuse Arguments of Lady Boyle"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Paintings.Painting_Parabola_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Paintings.Painting_Parabola_twk:DisTweaks_Interactable_PickupBase_91 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Daud and the Parabola of Lost Seasons"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Paintings.Painting_PostulateChild_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Paintings.Painting_PostulateChild_twk:DisTweaks_Interactable_PickupBase_92 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Custis, Morgan and the Postulate Child"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Paintings.Painting_QuaternionicGroan_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Paintings.Painting_QuaternionicGroan_twk:DisTweaks_Interactable_PickupBase_93 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="The Torturer's Quaternionic Groan"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Paintings.Painting_SelfPortrait_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Paintings.Painting_SelfPortrait_twk:DisTweaks_Interactable_PickupBase_94 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Light Along the Inverse Curve, Sokolov's Self Portrait"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Paintings.Painting_Void_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Paintings.Painting_Void_twk:DisTweaks_Interactable_PickupBase_95 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="The Outsider and the Circumscribed Void"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Pouches.Pouch_Coins_100_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Pouches.Pouch_Coins_100_twk:DisTweaks_Interactable_PickupBase_96 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Pouch"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Pouches.Pouch_Coins_10_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Pouches.Pouch_Coins_10_twk:DisTweaks_Interactable_PickupBase_97 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Pouch"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Pouches.Pouch_Coins_20_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Pouches.Pouch_Coins_20_twk:DisTweaks_Interactable_PickupBase_98 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Pouch"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Pouches.Pouch_Coins_25_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Pouches.Pouch_Coins_25_twk:DisTweaks_Interactable_PickupBase_99 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Pouch"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Pouches.Pouch_Coins_500_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Pouches.Pouch_Coins_500_twk:DisTweaks_Interactable_PickupBase_14 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Pouch"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Pouches.Pouch_Coins_50_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Pouches.Pouch_Coins_50_twk:DisTweaks_Interactable_PickupBase_100 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Pouch"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Pouches.Pouch_Coins_5_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Pouches.Pouch_Coins_5_twk:DisTweaks_Interactable_PickupBase_13 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Pouch"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[RKPearls.RKPearl_big_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[RKPearls.RKPearl_big_twk:DisTweaks_Interactable_PickupBase_25 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Large River Krust Pearl"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[RKPearls.RKPearl_Small_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[RKPearls.RKPearl_Small_twk:DisTweaks_Interactable_PickupBase_24 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Small River Krust Pearl"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Valuable_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Valuable_twk:DisTweaks_Interactable_PickupBase_3 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name=""
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+

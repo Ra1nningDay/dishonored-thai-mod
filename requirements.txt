@@ -1,0 +1,4 @@
+google-genai>=1.57.0
+lzokay>=1.1.0
+python-dotenv>=1.0.0
+tqdm>=4.66.0

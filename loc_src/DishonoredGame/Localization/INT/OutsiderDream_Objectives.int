@@ -1,0 +1,19 @@
+[OutsiderDream DishonoredObjective]
+m_Description="A Visit From The Outsider"
+
+[OutsiderDream:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Use your Blink power to reach the Outsider"
+m_Status=""
+
+[OutsiderDream:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Blink to the Broken Bridge"
+m_Status=""
+
+[OutsiderDream:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Use the Heart to find the hidden rune"
+m_Status=""
+
+[OutsiderDream:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Something's not right..."
+m_Status=""
+

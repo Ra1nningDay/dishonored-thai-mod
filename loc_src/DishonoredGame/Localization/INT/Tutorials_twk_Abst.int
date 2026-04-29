@@ -1,0 +1,50 @@
+[abstract_items.AdrenalineTutorial_Note DisAbstractItem]
+m_ItemName="Awareness Tutorial"
+m_PluralItemName=""
+m_Description="Adrenaline and Fatalities\nIf you build up enough adrenaline, the screen will glow at the edges, allowing you to kill an enemy with one attack. (Press Y when adrenaline is maxed to initiate an adrenaline kill.) You gain adrenaline by assassinating unaware enemies, or during sword combat by landing a successful strike, blocking or parrying.\n"
+
+[abstract_items.AwarenessTutorial_Note DisAbstractItem]
+m_ItemName="Awareness Tutorial"
+m_PluralItemName=""
+m_Description="Awareness\nWhen an enemy notices you, the edges of your vision will flicker. Move out of line-of-sight or into shadows quickly to avoid being spotted. \n"
+
+[abstract_items.DropDownTutorial_Note DisAbstractItem]
+m_ItemName="Plareholder Tutorial"
+m_PluralItemName=""
+m_Description="!!!!!!! Placeholder Tutorial, Don't Freak Out!!!!!!!!"
+
+[abstract_items.ElixirTutorial_Note DisAbstractItem]
+m_ItemName="Awareness Tutorial"
+m_PluralItemName=""
+m_Description="Bone Charms\nCarved from the bones and teeth of great whales, bone charms grant the owner small supernatural benefits. All collected bone charms are listed in the journal and there you can choose which 5 are active. (Note: All the bone charms you discover are persistent and available across all games.)\n"
+
+[abstract_items.FloorSoundTutorial_Note DisAbstractItem]
+m_ItemName="Awareness Tutorial"
+m_PluralItemName=""
+m_Description="Sound and Floor Surface\nMost of the time, running or walking are too quiet to alert nearby guards. However, you're louder on metal floor surfaces, especially when sprinting."
+
+[abstract_items.JournalTutorial_Note DisAbstractItem]
+m_ItemName="Awareness Tutorial"
+m_PluralItemName=""
+m_Description="The Journal\nYour objectives, notes and inventory can be found in your journal, including notes on your equipment upgrades, unusual abilities and special items. (Press Back to access the journal.)"
+
+[abstract_items.LightShadowTutorial_Note DisAbstractItem]
+m_ItemName="Awareness Tutorial"
+m_PluralItemName=""
+m_Description="Light and Shadow\nPress B to sneak. Enemies will have more difficulty spotting you in darkness, especially at greater distances. To stay hidden while sneaking, stick to shadows, hide behind things, and approach enemies from the back or sides.\n"
+
+[abstract_items.PlaceholderTuto DisAbstractItem]
+m_ItemName="Plareholder Tutorial"
+m_PluralItemName=""
+m_Description="!!!!!!! Placeholder Tutorial, Don't Freak Out!!!!!!!!"
+
+[abstract_items.RuneTutorial_Note DisAbstractItem]
+m_ItemName="Awareness Tutorial"
+m_PluralItemName=""
+m_Description="Runes\nCrafted from the skulls of whales, these rare artifacts serve as supernatural currency. Collecting and expending runes will allow you to acquire and upgrade unique powers. Runes and notes on your powers are recorded in your journal.  "
+
+[abstract_items.WhaleBoneCharmTutorial_Note DisAbstractItem]
+m_ItemName="Awareness Tutorial"
+m_PluralItemName=""
+m_Description="Bone Charms\nCarved from the bones and teeth of great whales, bone charms grant the owner small supernatural benefits. All collected bone charms are listed in the journal and there you can choose which 5 are active. (Note: All the bone charms you discover are persistent and available across all games.)\n"
+

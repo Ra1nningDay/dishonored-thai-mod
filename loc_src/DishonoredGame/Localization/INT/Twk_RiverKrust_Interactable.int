@@ -1,0 +1,8 @@
+[Twk_RiverKrust_Interactable_Default DisTweaks_InteractableInterface]
+m_Name="River Krust"
+m_InteractText=""
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+

@@ -1,0 +1,133 @@
+[BoyleAssassination DishonoredObjective]
+m_Description="Assassinate Lady Boyle"
+
+[BoyleAssassination:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Ride with Samuel to the Boyle Estate"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Identify which costume your target is wearing"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_10 DishonoredTask_Custom]
+m_Description="Samuel has moved! Find him - past the canal gate"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_11 DishonoredTask_Custom]
+m_Description="Process of Elimination - The Regent's lover is dead"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_12 DishonoredTask_Custom]
+m_Description="Find a way inside the Boyle Estate"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_13 DishonoredTask_Custom]
+m_Description="Eliminate Esma Boyle: Red Dress"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_14 DishonoredTask_Custom]
+m_Description="Eliminate Esma Boyle: White Dress"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_15 DishonoredTask_Custom]
+m_Description="Eliminate Esma Boyle: Black Dress"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_16 DishonoredTask_Custom]
+m_Description="Eliminate Lydia Boyle: Red Dress"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_17 DishonoredTask_Custom]
+m_Description="Eliminate Lydia Boyle: White Dress"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_18 DishonoredTask_Custom]
+m_Description="Eliminate Lydia Boyle: Black Dress"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_19 DishonoredTask_Custom]
+m_Description="Eliminate Waverly Boyle: Red Dress"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="(Nonlethal) Knock out Esma Boyle and deliver her alive to the basement"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_20 DishonoredTask_Custom]
+m_Description="Eliminate Waverly Boyle: White Dress"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_21 DishonoredTask_Custom]
+m_Description="Eliminate Waverly Boyle: Black Dress"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_22 DishonoredTask_Custom]
+m_Description="(Optional) Sneak upstairs and search the three bedrooms for clues"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_23 DishonoredTask_Custom]
+m_Description="(Optional) Gather information by talking with guests"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_24 DishonoredTask_Custom]
+m_Description="(Optional) Use the party invitation to bypass the doorman"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_25 DishonoredTask_Custom]
+m_Description="(Optional) Get Miss White a drink"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_26 DishonoredTask_Custom]
+m_Description="(Optional) Talk to Lord Brisby"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="(Nonlethal) Knock out Lydia Boyle and deliver her alive to the basement"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="(Nonlethal) Knock out Waverly Boyle and deliver her alive to the basement"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_5 DishonoredTask_Custom]
+m_Description="Talk to Lord Pendleton at the Hound Pits Pub"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_6 DishonoredTask_Custom]
+m_Description="Escape back to Samuel's boat"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_7 DishonoredTask_Custom]
+m_Description="Eliminate Esma Boyle"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_8 DishonoredTask_Custom]
+m_Description="Eliminate Lydia Boyle"
+m_Status=""
+
+[BoyleAssassination:DishonoredTask_Custom_9 DishonoredTask_Custom]
+m_Description="Eliminate Waverly Boyle"
+m_Status=""
+
+[BoyleOutsiderObjective DishonoredObjective]
+m_Description="Outsider Mission"
+
+[BoyleOutsiderObjective:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Find a lever and use it"
+m_Status=""
+
+[PendeltonsNote DishonoredObjective]
+m_Description="Pendleton's Note"
+
+[PendeltonsNote:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="(Optional) Deliver a note to Lord Shaw: He's in a wolf mask at the Boyle party"
+m_Status=""
+
+[PendeltonsNote:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Return to the Hound Pits Pub"
+m_Status=""
+
+[PendeltonsNote:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="(Optional) Follow Lord Shaw"
+m_Status=""
+

@@ -1,0 +1,15 @@
+[books.GrannyCameoSecret DisAbstractItem]
+m_ItemName="Explorer's Journal"
+m_PluralItemName=""
+m_Description="[Excerpt from the journal of an explorer and natural philosopher]\n\nDr. Hazian's interpretations of the Pandyssian carvings are the height of ignorance. The core theme is not renewal, but dire warning. The central figure is not a benign spirit. It is clearly a monster, and the jewel a type of fetish, the key to its dark potency perhaps.  \n\nThe panels should be read as follows: The hero-figure steals the jewel from the monster and casts it into an unquenchable fire. Thus, the monster is made mortal and the hero is able to slay it, breaking the cycle of terror.   \n\n[Note scrawled in the margins]\n\nVera has taken an inordinate interest in my field manuals. Such appetites are unseemly in a lady of her station. I shall have to reprimand her. \n\n[Second note, written in a different hand]\n\nSo dreary dreary, dearie\n"
+
+[books.GrannyRuneRecipe DisAbstractItem]
+m_ItemName="Strange Smelling Manuscript"
+m_PluralItemName=""
+m_Description="[Excerpt from a untitled manuscript, written in a scrawling hand]\n\nStronger than scrimshaw? A skull full of guile. Whale bile. Bones in a pile. White-scraped gleaming. Kindle fire and crackle fat. Big black gobs of spat. Fume up. Fume up. \n\nFeathers. Mad-eyed bird fell to ground. \n\nSeeds. Nettle. Needly. Needles see. \n\nStir a bit.\n"
+
+[GrannyRags_Cameo_AbsInv DisAbstractItem]
+m_ItemName="Granny Rags' Cameo"
+m_PluralItemName=""
+m_Description="Granny Rags' Cameo"
+

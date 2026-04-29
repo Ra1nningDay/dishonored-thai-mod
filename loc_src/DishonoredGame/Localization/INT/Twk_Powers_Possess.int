@@ -1,0 +1,5 @@
+[Twk_Powers_Possess DisTweaks_Possess]
+m_TargetObstructedMessage="Possession obstructed"
+m_TargetBusyMessage="This target cannot be possessed right now"
+m_DisallowPossessionMessage="This target is immune to Possession"
+

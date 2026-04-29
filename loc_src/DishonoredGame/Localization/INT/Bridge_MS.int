@@ -1,0 +1,8 @@
+[Climbable_chain_1900_Fix_Twk:DisTweaks_InteractableInterface_2 DisTweaks_InteractableInterface]
+m_Name="Chain"
+m_InteractText="`GBA_Use` Grab"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+

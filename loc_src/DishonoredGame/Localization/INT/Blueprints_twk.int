@@ -1,0 +1,84 @@
+[Pickups.BP_ArmorIncrease_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage="New upgrade available at Piero's: Improved Armor"
+
+[Pickups.BP_ArmorIncrease_twk:DisTweaks_Interactable_PickupBase_11 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="`i"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Pickups.BP_ExpBullets_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage="New upgrade available at Piero's: Pistol Explosive Shot"
+
+[Pickups.BP_ExpBullets_twk:DisTweaks_Interactable_PickupBase_12 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="`i"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Pickups.BP_FlareBolt_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage="New item available at Piero's: Incendiary Bolt"
+
+[Pickups.BP_FlareBolt_twk:DisTweaks_Interactable_PickupBase_13 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="`i"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Pickups.BP_HealthPotion_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage="New item available at Piero's: Sokolov's Health Elixir"
+
+[Pickups.BP_HealthPotion_twk:DisTweaks_Interactable_PickupBase_14 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="`i"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Pickups.BP_SilentRunning_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage="New upgrade available at Piero's: Boot Stealth 1"
+
+[Pickups.BP_SilentRunning_twk:DisTweaks_Interactable_PickupBase_16 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="`i"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Pickups.BP_SpyglassZoom_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage="New upgrade available at Piero's: Mask Optics 2"
+
+[Pickups.BP_SpyglassZoom_twk:DisTweaks_Interactable_PickupBase_0 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="`i"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Pickups.BP_StickyGrenade_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage="New upgrade available at Piero's: Sticky Grenade"
+
+[Pickups.BP_StickyGrenade_twk:DisTweaks_Interactable_PickupBase_17 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="`i"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+

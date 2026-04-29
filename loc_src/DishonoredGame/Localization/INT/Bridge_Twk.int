@@ -1,0 +1,135 @@
+[door_medium_poor_ext_metal_blocked_twk DisTweaks_Door]
+m_DoorOpenCCW.m_InteractTextOverride=""
+m_DoorOpenCW.m_InteractTextOverride=""
+m_DoorCloseCCW.m_InteractTextOverride="`GBA_Use` Close"
+m_DoorCloseCW.m_InteractTextOverride="`GBA_Use` Close"
+m_DoorSlamOpenCCW.m_InteractTextOverride=""
+m_DoorSlamOpenCW.m_InteractTextOverride=""
+m_UnlockInteractText="`GBA_Use` Unlock"
+m_LockedMessage=""
+m_UnauthorizedMessage=""
+m_FocusMessage=""
+m_FocusLockedMessage="Blocked from the other side"
+
+[door_medium_poor_ext_metal_blocked_twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Unbreakable Door"
+m_InteractText="`GBA_Use` Open"
+m_AltInteractText="Hold `GBA_Use` Keyhole"
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[door_small_poor_int_metal_blocked_twk DisTweaks_Door]
+m_DoorOpenCCW.m_InteractTextOverride=""
+m_DoorOpenCW.m_InteractTextOverride=""
+m_DoorCloseCCW.m_InteractTextOverride="`GBA_Use` Close"
+m_DoorCloseCW.m_InteractTextOverride="`GBA_Use` Close"
+m_DoorSlamOpenCCW.m_InteractTextOverride=""
+m_DoorSlamOpenCW.m_InteractTextOverride=""
+m_UnlockInteractText="`GBA_Use` Unlock"
+m_LockedMessage=""
+m_UnauthorizedMessage=""
+m_FocusMessage=""
+m_FocusLockedMessage="Blocked from the other side"
+
+[door_small_poor_int_metal_blocked_twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Door"
+m_InteractText="`GBA_Use` Open"
+m_AltInteractText="Hold `GBA_Use` Keyhole"
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[door_small_sewer_01_blocked_twk DisTweaks_Door]
+m_DoorOpenCCW.m_InteractTextOverride=""
+m_DoorOpenCW.m_InteractTextOverride=""
+m_DoorCloseCCW.m_InteractTextOverride="`GBA_Use` Close"
+m_DoorCloseCW.m_InteractTextOverride="`GBA_Use` Close"
+m_DoorSlamOpenCCW.m_InteractTextOverride=""
+m_DoorSlamOpenCW.m_InteractTextOverride=""
+m_UnlockInteractText="`GBA_Use` Unlock"
+m_LockedMessage=""
+m_UnauthorizedMessage=""
+m_FocusMessage=""
+m_FocusLockedMessage="Locked"
+
+[door_small_sewer_01_blocked_twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Unbreakable Door"
+m_InteractText="`GBA_Use` Open"
+m_AltInteractText="Hold `GBA_Use` Keyhole"
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[doors_transition_twk.part1_to_part2:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="To North End"
+m_InteractText="`GBA_Use` Open"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[doors_transition_twk.part1a_to_part1b:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="To Drawbridge Way"
+m_InteractText="`GBA_Use` Open"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[doors_transition_twk.part1b_to_part1a:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="To Southside Gate"
+m_InteractText="`GBA_Use` Open"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[doors_transition_twk.part1b_to_part1c:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="To Midrow Substation"
+m_InteractText="`GBA_Use` Open"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[doors_transition_twk.part1c_to_part1b:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="To Drawbridge Way"
+m_InteractText="`GBA_Use` Open"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[doors_transition_twk.part2_to_part1:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="To Midrow Substation"
+m_InteractText="`GBA_Use` Open"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[safe_painting_interact_close_twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Painting"
+m_InteractText="`GBA_Use` Open"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[safe_painting_interact_twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Painting"
+m_InteractText="`GBA_Use` Open"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[wall_lever_01_nostatic_twk:DisTweaks_InteractableInterface_0 DisTweaks_InteractableInterface]
+m_Name="Switch"
+m_InteractText="`GBA_Use` Use"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+

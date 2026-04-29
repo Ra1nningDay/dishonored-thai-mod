@@ -1,0 +1,73 @@
+[Abduct_Sokolov DishonoredObjective]
+m_Description="Abduct Sokolov"
+
+[Abduct_Sokolov:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Find Sokolov"
+m_Status=""
+
+[Abduct_Sokolov:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Carry Sokolov to Samuel the Boatman, under the bridge near Sokolov's home"
+m_Status=""
+
+[Abduct_Sokolov:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Travel with Samuel the Boatman to Kaldwin's Bridge"
+m_Status=""
+
+[Abduct_Sokolov:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Travel with Samuel (and Sokolov) back to the Hound Pits Pub"
+m_Status=""
+
+[Abduct_Sokolov:DishonoredTask_Custom_5 DishonoredTask_Custom]
+m_Description="Find and enter Sokolov's home"
+m_Status=""
+
+[Abduct_Sokolov:DishonoredTask_Custom_7 DishonoredTask_Custom]
+m_Description="Render Sokolov unconscious"
+m_Status=""
+
+[Abduct_Sokolov:DishonoredTask_Custom_8 DishonoredTask_Custom]
+m_Description="Deactivate the checkpoint spotlights so Samuel can move the boat closer to Sokolov's home"
+m_Status=""
+
+[Painting_Safe DishonoredObjective]
+m_Description="(Optional) Investigate Safe"
+
+[Painting_Safe:DishonoredTask_Custom_9 DishonoredTask_Custom]
+m_Description="(Optional) Open the safe hidden behind the painting"
+m_Status=""
+
+[Thug_Prisoner DishonoredObjective]
+m_Description="(Optional) Help the Scavenger"
+
+[Thug_Prisoner:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="(Optional) Find the cell key"
+m_Status=""
+
+[Thug_Prisoner:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="(Optional) Follow the scavenger"
+m_Status=""
+
+[Thug_Prisoner:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="(Optional) Kill the river krusts"
+m_Status=""
+
+[Thug_Prisoner:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="(Optional) Find the pier door key"
+m_Status=""
+
+[Thug_Prisoner:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="(Optional) Open the cell"
+m_Status=""
+
+[Thug_Prisoner:DishonoredTask_Custom_5 DishonoredTask_Custom]
+m_Description="(Optional) Follow the scavenger"
+m_Status=""
+
+[Thug_Prisoner:DishonoredTask_Custom_6 DishonoredTask_Custom]
+m_Description="(Optional) Open the pier door"
+m_Status=""
+
+[Thug_Prisoner:DishonoredTask_Custom_7 DishonoredTask_Custom]
+m_Description="(Optional) Follow the scavenger"
+m_Status=""
+

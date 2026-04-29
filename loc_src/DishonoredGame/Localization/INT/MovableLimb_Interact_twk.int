@@ -1,0 +1,8 @@
+[MovableLimb_Interact_twk DisTweaks_InteractableInterface]
+m_Name="Severed Body Part"
+m_InteractText="`GBA_Use` Carry"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+

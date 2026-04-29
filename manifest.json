@@ -1,0 +1,3288 @@
+{
+  "game_dir": "D:\\Steam\\steamapps\\common\\Dishonored",
+  "generated_at": "2026-04-25T18:34:25.446417+00:00",
+  "file_count": 656,
+  "string_count": 11663,
+  "files": [
+    {
+      "path": "DishonoredGame/Localization/INT/ArtDealer_MS.int",
+      "bytes": 981,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/AssassinsTraining_MS.int",
+      "bytes": 3260,
+      "strings": 8
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/AudioGraph_Assets.int",
+      "bytes": 570,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/AudioGraph_Twk.int",
+      "bytes": 12421,
+      "strings": 109
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/BendTimeMassacre_MS_Tweak.int",
+      "bytes": 4100,
+      "strings": 11
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Blueprints_twk.int",
+      "bytes": 2931,
+      "strings": 14
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Blueprints_twk_Abst.int",
+      "bytes": 2281,
+      "strings": 19
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Boyle_AbstractInv_Assets.int",
+      "bytes": 2687,
+      "strings": 10
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Boyle_AbstractInv_MS.int",
+      "bytes": 929,
+      "strings": 14
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/boyle_ext_MS.int",
+      "bytes": 475,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/boyle_int_MS.int",
+      "bytes": 444,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Boyle_Objectives.int",
+      "bytes": 4640,
+      "strings": 34
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Boyle_Twk.int",
+      "bytes": 2833,
+      "strings": 21
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Bridge_Abstract.int",
+      "bytes": 3513,
+      "strings": 14
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Bridge_MS.int",
+      "bytes": 231,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Bridge_Objectives.int",
+      "bytes": 2413,
+      "strings": 19
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Bridge_Tweaks.int",
+      "bytes": 2108,
+      "strings": 9
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Bridge_Twk.int",
+      "bytes": 4387,
+      "strings": 39
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Brothel_Objectives.int",
+      "bytes": 3508,
+      "strings": 25
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Brothel_Tweak.int",
+      "bytes": 726,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Brothel_Twk.int",
+      "bytes": 3660,
+      "strings": 16
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/ChainGauntlet_Script_MS.int",
+      "bytes": 6256,
+      "strings": 18
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/ChainKill_Script_MS.int",
+      "bytes": 5984,
+      "strings": 22
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/ChapterNotes_twk.int",
+      "bytes": 66316,
+      "strings": 278
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Climbable_Twk.int",
+      "bytes": 2369,
+      "strings": 21
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Components_twk.int",
+      "bytes": 2630,
+      "strings": 14
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Countdown_MS.int",
+      "bytes": 3960,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Descriptions.int",
+      "bytes": 290,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DishonoredGame.int",
+      "bytes": 186370,
+      "strings": 1148
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Distillery_MS.int",
+      "bytes": 775,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC05_01.int",
+      "bytes": 2008,
+      "strings": 9
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC05_Accuracy.int",
+      "bytes": 456,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC05_BendTimeMassacre.int",
+      "bytes": 6984,
+      "strings": 24
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC05_bootcamp.int",
+      "bytes": 5250,
+      "strings": 22
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC05_CatchMeIfYouCan.int",
+      "bytes": 386,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC05_ChainGauntlet.int",
+      "bytes": 974,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC05_ChainKill.int",
+      "bytes": 6278,
+      "strings": 26
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC05_Countdown.int",
+      "bytes": 538,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC05_infiltrate01.int",
+      "bytes": 962,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC05_movable_twk.int",
+      "bytes": 994,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC05_MysteryMan.int",
+      "bytes": 2344,
+      "strings": 10
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC05_race01.int",
+      "bytes": 412,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC05_TheThreeKeys.int",
+      "bytes": 2572,
+      "strings": 10
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC05_Thief.int",
+      "bytes": 3146,
+      "strings": 14
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC05_usable_twk.int",
+      "bytes": 530,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Assault_Objectives.int",
+      "bytes": 12250,
+      "strings": 44
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Attach_Butcher.int",
+      "bytes": 1236,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_AudioGraph_Twk.int",
+      "bytes": 2360,
+      "strings": 12
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Blueprints_seekfree.int",
+      "bytes": 2192,
+      "strings": 8
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Blueprints_twk.int",
+      "bytes": 1086,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_ChapterInfoList.int",
+      "bytes": 3554,
+      "strings": 12
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_ChapterNotes_twk.int",
+      "bytes": 13992,
+      "strings": 56
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_DaudBase_Script.INT",
+      "bytes": 8980,
+      "strings": 28
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_DaudsBase_AbsInv_MS.int",
+      "bytes": 4956,
+      "strings": 10
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_DaudsBase_MS.int",
+      "bytes": 2540,
+      "strings": 8
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_DishonoredGameFull_P.INT",
+      "bytes": 406,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Intro_MS_Abst.int",
+      "bytes": 1176,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Intro_Objectives.int",
+      "bytes": 928,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Inv_ArcMine.int",
+      "bytes": 1898,
+      "strings": 10
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Inv_CleaverButcher.int",
+      "bytes": 274,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Inv_NPC_Butcher.int",
+      "bytes": 300,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Inv_SumAssassin.int",
+      "bytes": 222,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_LocationMaps_Assets.int",
+      "bytes": 6730,
+      "strings": 16
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_MissionStats.int",
+      "bytes": 4044,
+      "strings": 27
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Notes_Slaughter.int",
+      "bytes": 24340,
+      "strings": 48
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pckp_Ammo.int",
+      "bytes": 798,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pckp_Heirlooms.int",
+      "bytes": 7614,
+      "strings": 28
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pckp_Maps.int",
+      "bytes": 832,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Proj_Flashsmoke.int",
+      "bytes": 486,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Proj_SawProjectiles.int",
+      "bytes": 798,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pwn_Aristo_F_Timsh.int",
+      "bytes": 212,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pwn_Assassin_Lieut.int",
+      "bytes": 854,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pwn_Butcher.int",
+      "bytes": 226,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pwn_CleaverButcher_Base.int",
+      "bytes": 230,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pwn_Dead_NPCs.int",
+      "bytes": 708,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pwn_Laborer_F_1.int",
+      "bytes": 214,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pwn_Laborer_F_Ames.int",
+      "bytes": 212,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pwn_Laborer_MTall_1.int",
+      "bytes": 222,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pwn_MiddleClass_MTall_1.int",
+      "bytes": 228,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pwn_MTall_Rothwild.int",
+      "bytes": 286,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pwn_MTall_Timsh.int",
+      "bytes": 786,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pwn_ThugWhiskey_MSmall_1.int",
+      "bytes": 236,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Pwn_Witch_Delilah.int",
+      "bytes": 244,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_RewireTool.int",
+      "bytes": 462,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_SecuritySystems_twk.int",
+      "bytes": 8650,
+      "strings": 41
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Slaughter_Ext_Assn.INT",
+      "bytes": 260,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Slaughter_Ext_P.INT",
+      "bytes": 1392,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Slaughter_Ext_Script.INT",
+      "bytes": 4518,
+      "strings": 14
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Slaughter_Int_Assassin.INT",
+      "bytes": 260,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Slaughter_Int_Script.INT",
+      "bytes": 19336,
+      "strings": 65
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Slaughter_Int_Script2.INT",
+      "bytes": 7416,
+      "strings": 23
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Slaughter_MS_Abst.int",
+      "bytes": 658,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Slaughter_Objectives.int",
+      "bytes": 19444,
+      "strings": 67
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Slaughter_Twk.int",
+      "bytes": 10028,
+      "strings": 54
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Store_SeekFree.int",
+      "bytes": 198,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Timsh_Estate_P.INT",
+      "bytes": 986,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Timsh_Estate_Scripts.INT",
+      "bytes": 16888,
+      "strings": 59
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Timsh_MS_Abst.int",
+      "bytes": 32916,
+      "strings": 78
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Timsh_MS_Pawns.int",
+      "bytes": 3748,
+      "strings": 17
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Timsh_MS_Tweak.int",
+      "bytes": 8398,
+      "strings": 41
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Timsh_Objectives.int",
+      "bytes": 9716,
+      "strings": 34
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Timsh_Streets_P.INT",
+      "bytes": 1462,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Timsh_Streets_Scripts.INT",
+      "bytes": 9140,
+      "strings": 32
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Tower_Script.INT",
+      "bytes": 830,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Traps_twk.int",
+      "bytes": 496,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Tutorials_twk.int",
+      "bytes": 1910,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Twk_Inv_GrenadeDaud.int",
+      "bytes": 1904,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Twk_Inv_PlayerSpecific.int",
+      "bytes": 966,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Twk_Player_Daud.int",
+      "bytes": 4812,
+      "strings": 46
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Twk_Powers_Assassummon.int",
+      "bytes": 6020,
+      "strings": 63
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Twk_Store.int",
+      "bytes": 10930,
+      "strings": 82
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Twk_UI.int",
+      "bytes": 9432,
+      "strings": 46
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Twk_UI_MainMenu.int",
+      "bytes": 534,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_Twk_Upgrades.int",
+      "bytes": 7826,
+      "strings": 49
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC06_WrittenNotes_twk.int",
+      "bytes": 74262,
+      "strings": 34
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_AudioGraph_Twk.int",
+      "bytes": 672,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Base_Objectives.int",
+      "bytes": 1430,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/dlc07_baseintro_twk.int",
+      "bytes": 470,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Blueprints_seekfree.int",
+      "bytes": 562,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Blueprints_twk.int",
+      "bytes": 270,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Brig_AbstInv_Seekfree.int",
+      "bytes": 18204,
+      "strings": 54
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Brig_AbstractInv_MS.int",
+      "bytes": 1102,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Brig_Void_MS.int",
+      "bytes": 608,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_BrigLever.int",
+      "bytes": 4430,
+      "strings": 19
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Brigmore_Objectives.int",
+      "bytes": 11648,
+      "strings": 40
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Brigmore_Void_FX.int",
+      "bytes": 688,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_ChapterInfoList.int",
+      "bytes": 4290,
+      "strings": 17
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_ChapterNotes_twk.int",
+      "bytes": 25612,
+      "strings": 122
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Coldridge_AbsInv_MS.int",
+      "bytes": 18456,
+      "strings": 54
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Coldridge_MS.int",
+      "bytes": 6658,
+      "strings": 26
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Coldridge_Objectives.int",
+      "bytes": 8364,
+      "strings": 30
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_DesignTemp.int",
+      "bytes": 216,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_DraperMill_AbsInv_MS.int",
+      "bytes": 6930,
+      "strings": 22
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_DraperMill_Twk.int",
+      "bytes": 6504,
+      "strings": 33
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_DraperShip_Twk.int",
+      "bytes": 1540,
+      "strings": 8
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_DraperStreet_Twk.int",
+      "bytes": 3762,
+      "strings": 19
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_DrapersWard_Objectives.int",
+      "bytes": 8538,
+      "strings": 33
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_DWEngineCoil_Objectives.int",
+      "bytes": 5412,
+      "strings": 19
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_DWGeezer_Objectives.int",
+      "bytes": 3110,
+      "strings": 11
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_DWSewer_AbsInv_MS.int",
+      "bytes": 3268,
+      "strings": 10
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_DWSewer_Objectives.int",
+      "bytes": 4072,
+      "strings": 14
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_DWSewer_Twk.int",
+      "bytes": 2804,
+      "strings": 13
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_DWShip_MS_SeekFree.int",
+      "bytes": 3338,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_DWStreets_AbsInv_MS.int",
+      "bytes": 29898,
+      "strings": 46
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_GraveHound.int",
+      "bytes": 280,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Inv_Corvo.int",
+      "bytes": 230,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Inv_Daud.int",
+      "bytes": 356,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Inv_Tentacle.int",
+      "bytes": 218,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Inv_Thug.int",
+      "bytes": 772,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Inv_Witch.int",
+      "bytes": 234,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_MissionStats.int",
+      "bytes": 10670,
+      "strings": 84
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Notes_DrapersWard.int",
+      "bytes": 1350,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_NPCPlotSettings.int",
+      "bytes": 566,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pckp_CrackedBoneCharms.int",
+      "bytes": 242,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pckp_Heirlooms.int",
+      "bytes": 5106,
+      "strings": 19
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pwn_Civilian.int",
+      "bytes": 414,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pwn_Corvo.int",
+      "bytes": 228,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pwn_DeadPawns.int",
+      "bytes": 218,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pwn_EdgarWakefield.int",
+      "bytes": 286,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pwn_F_DeadEelThug.int",
+      "bytes": 224,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pwn_Geezer.int",
+      "bytes": 238,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pwn_Gravehound.int",
+      "bytes": 496,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pwn_Laborer.int",
+      "bytes": 678,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pwn_LizzyStride.int",
+      "bytes": 268,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pwn_MSmall_DeadEelThug.int",
+      "bytes": 322,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pwn_NurseTrimble.int",
+      "bytes": 274,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pwn_Prisoner.int",
+      "bytes": 872,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pwn_Tentacle.int",
+      "bytes": 206,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pwn_Witch.int",
+      "bytes": 438,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Pwn_Witch_Delilah.int",
+      "bytes": 252,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Store_SeekFree.int",
+      "bytes": 198,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Twk_Player_Daud.int",
+      "bytes": 8734,
+      "strings": 68
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Twk_Powers_Assassummon.int",
+      "bytes": 5912,
+      "strings": 62
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Twk_Store.int",
+      "bytes": 20926,
+      "strings": 168
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Twk_UI.int",
+      "bytes": 10586,
+      "strings": 50
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_Twk_Upgrades.int",
+      "bytes": 1082,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_usable_twk.int",
+      "bytes": 1562,
+      "strings": 10
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DLC07_WrittenNotes_twk.int",
+      "bytes": 102836,
+      "strings": 59
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/doors_transition_twk.int",
+      "bytes": 2580,
+      "strings": 24
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/doors_twk.int",
+      "bytes": 54784,
+      "strings": 236
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/DropAttack_Script_MS.int",
+      "bytes": 4788,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/E3_Tweaks.int",
+      "bytes": 700,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Flooded_AbstractInv_MS.int",
+      "bytes": 39988,
+      "strings": 62
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Flooded_Objectives.int",
+      "bytes": 2953,
+      "strings": 21
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Flooded_Tweaks.int",
+      "bytes": 7784,
+      "strings": 36
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Flooded_Twk.int",
+      "bytes": 18480,
+      "strings": 83
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Galvani_MS.int",
+      "bytes": 212,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/GFxUI.int",
+      "bytes": 420,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Hub_AbstInv.int",
+      "bytes": 16482,
+      "strings": 24
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Hub_AbstractInv_MS.int",
+      "bytes": 452,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Hub_FX.int",
+      "bytes": 536,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Hub_MS.int",
+      "bytes": 2202,
+      "strings": 7
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Hub_Twk.int",
+      "bytes": 13082,
+      "strings": 51
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/izerraf_LocTest.int",
+      "bytes": 248,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/jlake_Objectives.int",
+      "bytes": 968,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_ArtDealer_Audio.int",
+      "bytes": 328,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_ArtDealer_Scripts.int",
+      "bytes": 1639,
+      "strings": 13
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Boyle_Ext_Audio.int",
+      "bytes": 798,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Boyle_Ext_P.int",
+      "bytes": 2649,
+      "strings": 19
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Boyle_Ext_Script.int",
+      "bytes": 1753,
+      "strings": 13
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Boyle_Int_Audio.int",
+      "bytes": 1659,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Boyle_Int_P.int",
+      "bytes": 882,
+      "strings": 8
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Boyle_Int_Script.int",
+      "bytes": 6299,
+      "strings": 40
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_BoyleStreet_Ext_Script.int",
+      "bytes": 2310,
+      "strings": 17
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Bridge_Part1a_Audio.int",
+      "bytes": 374,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Bridge_Part1a_Script.int",
+      "bytes": 1537,
+      "strings": 12
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Bridge_Part1b_Audio.int",
+      "bytes": 867,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Bridge_Part1b_Script.int",
+      "bytes": 3051,
+      "strings": 26
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Bridge_Part1c_Audio.int",
+      "bytes": 162,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Bridge_Part1c_Script.int",
+      "bytes": 1501,
+      "strings": 12
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Bridge_Part2_Audio.int",
+      "bytes": 812,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Bridge_Part2_Script.int",
+      "bytes": 3390,
+      "strings": 25
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Brothel_Audio.int",
+      "bytes": 2296,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Brothel_Script.int",
+      "bytes": 5970,
+      "strings": 41
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Distillery2_Audio.int",
+      "bytes": 368,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Distillery2_P.int",
+      "bytes": 286,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Distillery2_Script.int",
+      "bytes": 2000,
+      "strings": 10
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Distillery_Audio.int",
+      "bytes": 368,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Distillery_Loot.int",
+      "bytes": 1335,
+      "strings": 10
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Distillery_Strt1Script.int",
+      "bytes": 2210,
+      "strings": 9
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_Arena_P.INT",
+      "bytes": 2228,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_Arena_Script.INT",
+      "bytes": 1794,
+      "strings": 7
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_ATrain_P.INT",
+      "bytes": 244,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_ATrain_Script.INT",
+      "bytes": 1576,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_BTM_P.INT",
+      "bytes": 2654,
+      "strings": 8
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_BTM_Script_01.INT",
+      "bytes": 6352,
+      "strings": 17
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_BTM_Script_02.INT",
+      "bytes": 7032,
+      "strings": 17
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_BTM_Script_03.INT",
+      "bytes": 7734,
+      "strings": 19
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_BTM_Script_04.INT",
+      "bytes": 7900,
+      "strings": 21
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_BTM_Script_05.INT",
+      "bytes": 8598,
+      "strings": 24
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_BTM_Script_06.INT",
+      "bytes": 7332,
+      "strings": 19
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_ChainKill_P.INT",
+      "bytes": 2220,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_ChainKill_Phase_01.INT",
+      "bytes": 3596,
+      "strings": 8
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_ChainKill_Phase_02.INT",
+      "bytes": 3956,
+      "strings": 7
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_ChainKill_Phase_03.INT",
+      "bytes": 4904,
+      "strings": 7
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_ChainKill_Phase_04.INT",
+      "bytes": 6080,
+      "strings": 7
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_ChainKill_Phase_05.INT",
+      "bytes": 7746,
+      "strings": 8
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_ChainKill_Phase_06.INT",
+      "bytes": 6646,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_ChainKill_Script.INT",
+      "bytes": 3392,
+      "strings": 12
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_Cntdwn_Script.INT",
+      "bytes": 5642,
+      "strings": 17
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_Countdown_P.INT",
+      "bytes": 244,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_DropAttack_P.INT",
+      "bytes": 1574,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_DrpAtt_Env.INT",
+      "bytes": 386,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_DrpAtt_Script.INT",
+      "bytes": 408,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_MysteryMan_P.INT",
+      "bytes": 786,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_MystMan_Audio.INT",
+      "bytes": 1788,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_MystMan_Env.INT",
+      "bytes": 130,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_MystMan_Script.INT",
+      "bytes": 13924,
+      "strings": 42
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_OilRain_Script.INT",
+      "bytes": 4224,
+      "strings": 13
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_Race_Script.INT",
+      "bytes": 4358,
+      "strings": 10
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_Thief_Audio.INT",
+      "bytes": 3058,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_Thief_P.INT",
+      "bytes": 960,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC05_Thief_Script.INT",
+      "bytes": 18586,
+      "strings": 54
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_BaseIntro_Audio.INT",
+      "bytes": 506,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_BaseIntro_Script.INT",
+      "bytes": 2436,
+      "strings": 14
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_Brig_Ext_Audio.INT",
+      "bytes": 128,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_Brig_Ext_P.INT",
+      "bytes": 408,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_Brig_Ext_Script.INT",
+      "bytes": 7010,
+      "strings": 25
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_Brig_ScriptNew.INT",
+      "bytes": 280,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_Brigmore_Int_Audio.INT",
+      "bytes": 514,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_Brigmore_Int_Script.INT",
+      "bytes": 6388,
+      "strings": 24
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_Brigmore_Void_Script.INT",
+      "bytes": 4836,
+      "strings": 15
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_Coldridge_Audio.INT",
+      "bytes": 1150,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_Coldridge_Script.INT",
+      "bytes": 31582,
+      "strings": 96
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_DraperMill_Audio.INT",
+      "bytes": 506,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_DraperMill_P.INT",
+      "bytes": 1362,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_DraperMill_Script.INT",
+      "bytes": 14826,
+      "strings": 52
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_DraperSewer_Audio.INT",
+      "bytes": 380,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_DraperSewer_Script.INT",
+      "bytes": 1962,
+      "strings": 8
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_DraperSewers_P.INT",
+      "bytes": 2546,
+      "strings": 10
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_DraperShip_Loot.INT",
+      "bytes": 518,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_DraperShip_P.INT",
+      "bytes": 1370,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_DraperShip_Script.INT",
+      "bytes": 6486,
+      "strings": 22
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_DraperStreets_Audio.INT",
+      "bytes": 380,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_DraperStreets_Loot.INT",
+      "bytes": 1310,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_DraperStreets_P.INT",
+      "bytes": 1340,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_DraperStreets_Script.INT",
+      "bytes": 11250,
+      "strings": 43
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_DLC07_Endgame_Script.INT",
+      "bytes": 424,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Flooded_FAssassins_Audio.int",
+      "bytes": 356,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Flooded_FAssassins_P.int",
+      "bytes": 457,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Flooded_FAssassins_Script.int",
+      "bytes": 4214,
+      "strings": 15
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Flooded_FGate_Audio.int",
+      "bytes": 1519,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Flooded_FGate_P.int",
+      "bytes": 585,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Flooded_FGate_Script.int",
+      "bytes": 2724,
+      "strings": 20
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Flooded_FRefinery_Audio.int",
+      "bytes": 162,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Flooded_FRefinery_Intro.int",
+      "bytes": 149,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Flooded_FRefinery_P.int",
+      "bytes": 507,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Flooded_FRefinery_Script.int",
+      "bytes": 1005,
+      "strings": 8
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Flooded_FStreets_P.int",
+      "bytes": 719,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Flooded_FStreets_Script.int",
+      "bytes": 950,
+      "strings": 7
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Galvani1_Audio.int",
+      "bytes": 1429,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Galvani1_Scripts.int",
+      "bytes": 1350,
+      "strings": 10
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Galvani1_Strt1_Scripts.int",
+      "bytes": 301,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Galvani1_Strt2_Scripts.int",
+      "bytes": 687,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Isl_Audio_Master.int",
+      "bytes": 200,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Isl_Audio_Slave.int",
+      "bytes": 200,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Isl_Common_Master.int",
+      "bytes": 1943,
+      "strings": 11
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Isl_Common_Slave.int",
+      "bytes": 1943,
+      "strings": 11
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Isl_Geom_Master.int",
+      "bytes": 324,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Isl_Geom_Slave.int",
+      "bytes": 324,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Isl_HighChaos_Script.int",
+      "bytes": 658,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Isl_LowChaos_Script.int",
+      "bytes": 159,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Isl_Script_Master.int",
+      "bytes": 2886,
+      "strings": 22
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Isl_Script_Slave.int",
+      "bytes": 2886,
+      "strings": 22
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_LightH_Audio_Master.int",
+      "bytes": 162,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_LightH_Audio_Slave.int",
+      "bytes": 162,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_LightH_HighChaos_Script.int",
+      "bytes": 981,
+      "strings": 8
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_LightH_LowChaos_Script.int",
+      "bytes": 746,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_LightH_Script_Master.int",
+      "bytes": 682,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_LightH_Script_Slave.int",
+      "bytes": 682,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_OutsiderDream_P.int",
+      "bytes": 81,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_OutsiderDream_Script.int",
+      "bytes": 2376,
+      "strings": 14
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Ovrsr_Audio.int",
+      "bytes": 1821,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Ovrsr_Back_Audio.int",
+      "bytes": 565,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Ovrsr_Back_Script.int",
+      "bytes": 5374,
+      "strings": 33
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Ovrsr_Kennel_Audio.int",
+      "bytes": 752,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Ovrsr_Kennel_Script.int",
+      "bytes": 3893,
+      "strings": 25
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Ovrsr_ReturnPath.int",
+      "bytes": 324,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Ovrsr_Script.int",
+      "bytes": 9747,
+      "strings": 72
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Prison_Audio.int",
+      "bytes": 721,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Prison_P.int",
+      "bytes": 81,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Prison_Script.int",
+      "bytes": 11620,
+      "strings": 69
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_PrsnSewer_geo.int",
+      "bytes": 324,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_PrsnSewer_P.int",
+      "bytes": 228,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_PrsnSewer_RatScene.int",
+      "bytes": 162,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_PrsnSewer_Script.int",
+      "bytes": 1961,
+      "strings": 12
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_Assault_Env.int",
+      "bytes": 110,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_Day_Audio.int",
+      "bytes": 2330,
+      "strings": 19
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_Day_Env.int",
+      "bytes": 191,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_Dusk_Audio.int",
+      "bytes": 2316,
+      "strings": 19
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_Dusk_Env.int",
+      "bytes": 191,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_Dusk_P.int",
+      "bytes": 133,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_FromBoyle_Script.int",
+      "bytes": 1312,
+      "strings": 9
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_FromBridge_Script.int",
+      "bytes": 781,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_FromBridge_Script_Sleep.int",
+      "bytes": 770,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_FromBrothel_Script.int",
+      "bytes": 949,
+      "strings": 7
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_FromFlooded_Script.int",
+      "bytes": 6777,
+      "strings": 51
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_FromOvrsr_Script.int",
+      "bytes": 1126,
+      "strings": 9
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_FromOvrsr_Script_Sleep.int",
+      "bytes": 3231,
+      "strings": 25
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_FromPrison_Script.int",
+      "bytes": 4503,
+      "strings": 34
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_FromPrison_Script_Sleep.int",
+      "bytes": 910,
+      "strings": 7
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_FromTwrReturn_Script.int",
+      "bytes": 706,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_Morning_Audio.int",
+      "bytes": 1965,
+      "strings": 16
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_Morning_Env.int",
+      "bytes": 191,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_Morning_P.int",
+      "bytes": 133,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_Night_Audio.int",
+      "bytes": 2225,
+      "strings": 19
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Pub_Night_Env.int",
+      "bytes": 191,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Streets1_Audio.int",
+      "bytes": 207,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Streets1_P.int",
+      "bytes": 212,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Streets1_Script.int",
+      "bytes": 5535,
+      "strings": 35
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Streets2_Audio.int",
+      "bytes": 132,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Streets2_P.int",
+      "bytes": 120,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Streets2_Script.int",
+      "bytes": 5073,
+      "strings": 37
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Streetsewer_Audio.int",
+      "bytes": 127,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Streetsewer_P.int",
+      "bytes": 224,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Streetsewer_Script.int",
+      "bytes": 6700,
+      "strings": 46
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_Tower_Script.int",
+      "bytes": 4643,
+      "strings": 26
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_TowerRtrn_Int_Audio.int",
+      "bytes": 3075,
+      "strings": 10
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_TowerRtrn_Int_Script.int",
+      "bytes": 5950,
+      "strings": 39
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_TowerRtrn_Yard_Audio.int",
+      "bytes": 856,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_TowerRtrn_Yard_P.int",
+      "bytes": 247,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_TowerRtrn_Yard_Roof_Script.int",
+      "bytes": 480,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/L_TowerRtrn_Yard_Script.int",
+      "bytes": 1600,
+      "strings": 13
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Lighthouse_Island_MS.int",
+      "bytes": 9550,
+      "strings": 43
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Lighthouse_Objectives.int",
+      "bytes": 1963,
+      "strings": 17
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Lighthouse_Tweaks.int",
+      "bytes": 7042,
+      "strings": 27
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Lighthouse_Twk.int",
+      "bytes": 4132,
+      "strings": 18
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/LocationMaps_Assets.int",
+      "bytes": 4751,
+      "strings": 22
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Money_twk.int",
+      "bytes": 37102,
+      "strings": 183
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Money_twk_Abs.int",
+      "bytes": 136,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/movable_twk.int",
+      "bytes": 28972,
+      "strings": 194
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/MovableLimb_Interact_twk.int",
+      "bytes": 206,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/MysteryMan_MS.int",
+      "bytes": 14628,
+      "strings": 57
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/OilRain_MS.int",
+      "bytes": 6012,
+      "strings": 14
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/OutsiderDream_Objectives.int",
+      "bytes": 595,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/OutsiderShrine_twk.int",
+      "bytes": 237,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Overseer_DesignTemp.int",
+      "bytes": 1902,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Overseer_MS.int",
+      "bytes": 1376,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Overseer_Twk.int",
+      "bytes": 36582,
+      "strings": 135
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Ovrsr_AbstractInv_Assets.int",
+      "bytes": 3648,
+      "strings": 18
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Ovrsr_AbstractInv_MS.int",
+      "bytes": 53066,
+      "strings": 118
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Ovrsr_Objectives.int",
+      "bytes": 4098,
+      "strings": 27
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/PASpeaker_twk.int",
+      "bytes": 196,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pawn_FighterCiv_MTall_1.int",
+      "bytes": 726,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pickups_twk.int",
+      "bytes": 49900,
+      "strings": 163
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pickups_twk_Keys.int",
+      "bytes": 2500,
+      "strings": 15
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Prison_AbstractInv_Assets.int",
+      "bytes": 794,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Prison_AbstractInv_MS.int",
+      "bytes": 1808,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Prison_MS.int",
+      "bytes": 5836,
+      "strings": 26
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Prison_Objectives.int",
+      "bytes": 3277,
+      "strings": 28
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/PrsnSewer_Twk.int",
+      "bytes": 2150,
+      "strings": 20
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pub_Objectives.int",
+      "bytes": 10787,
+      "strings": 85
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Aristo_F_1.int",
+      "bytes": 694,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Aristo_F_1_Mask1.int",
+      "bytes": 718,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Aristo_F_2.int",
+      "bytes": 694,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Aristo_F_3.int",
+      "bytes": 694,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Aristo_F_4.int",
+      "bytes": 694,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Aristo_MTall_1.int",
+      "bytes": 710,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Aristo_MTall_1_Mask1.int",
+      "bytes": 750,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Aristo_MTall_2.int",
+      "bytes": 710,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Aristo_MTall_3.int",
+      "bytes": 710,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Aristo_MTall_4.int",
+      "bytes": 710,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Assassin_MTall_1.int",
+      "bytes": 2182,
+      "strings": 9
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Assassin_MTBase.int",
+      "bytes": 710,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_AssassinIntro_MTall_1.int",
+      "bytes": 734,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_AssassinSlack_MTall_1.int",
+      "bytes": 734,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Bridge.int",
+      "bytes": 742,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_BrothelMadam_F.int",
+      "bytes": 720,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_CityGuard_MSmall_0.int",
+      "bytes": 738,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_CityGuard_MSmall_1.int",
+      "bytes": 738,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_CityGuard_MSmall_1_Full1.int",
+      "bytes": 762,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_CityGuard_MSmall_1_Helm1.int",
+      "bytes": 764,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_CityGuard_MSmall_1_Mask1.int",
+      "bytes": 762,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_CityGuard_MSmall_2.int",
+      "bytes": 738,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_CityGuard_MSmall_2_Helm1.int",
+      "bytes": 764,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_CityGuard_MSmall_2_Mask2.int",
+      "bytes": 734,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_CityGuard_MSmall_3.int",
+      "bytes": 738,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_CityGuard_MSmall_3_Helm1.int",
+      "bytes": 762,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_CityGuard_MSmall_3_Mask1.int",
+      "bytes": 762,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Civ_Base.int",
+      "bytes": 3426,
+      "strings": 15
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Daud_MTall_1.int",
+      "bytes": 2228,
+      "strings": 9
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Dead_NPCs.int",
+      "bytes": 15066,
+      "strings": 63
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_EliteGuard_Base.int",
+      "bytes": 700,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/pwn_eliteguard_mtall_0.int",
+      "bytes": 732,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/pwn_eliteguard_mtall_1.int",
+      "bytes": 732,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_EliteGuard_MTall_1_Full1.int",
+      "bytes": 756,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_EliteGuard_MTall_1_Helm1.int",
+      "bytes": 758,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_EliteGuard_MTall_1_Mask1.int",
+      "bytes": 756,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/pwn_eliteguard_mtall_2.int",
+      "bytes": 734,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_EliteGuard_MTall_2_Helm1.int",
+      "bytes": 758,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_EliteGuard_MTall_2_Mask2.int",
+      "bytes": 728,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/pwn_eliteguard_mtall_3.int",
+      "bytes": 732,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_EliteGuard_MTall_3_Helm1.int",
+      "bytes": 758,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_EliteGuard_MTall_3_Mask1.int",
+      "bytes": 756,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/pwn_eliteguard_mtall_4.int",
+      "bytes": 734,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_EliteGuard_MTall_4_Helm1.int",
+      "bytes": 758,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/pwn_eliteguard_mtall_4_Hub7.int",
+      "bytes": 724,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_EliteGuard_MTall_4_Mask2.int",
+      "bytes": 728,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/pwn_eliteguard_mtall_5.int",
+      "bytes": 732,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_EliteGuard_MTall_5_Helm1.int",
+      "bytes": 756,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_EliteGuard_MTall_5_Hub7.int",
+      "bytes": 724,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_EliteGuard_Prison.int",
+      "bytes": 3652,
+      "strings": 15
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_ExecSister_F.int",
+      "bytes": 692,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_GrannyRags_F.int",
+      "bytes": 1404,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Grif_MSmall.int",
+      "bytes": 1414,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Guard_Base.int",
+      "bytes": 2708,
+      "strings": 11
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_LeglessBum_MSmall.int",
+      "bytes": 720,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_LowerGuard_MTall_0.int",
+      "bytes": 740,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_LowerGuard_MTall_0_Mask1.int",
+      "bytes": 764,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_LowerGuard_MTall_1.int",
+      "bytes": 740,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_LowerGuard_MTall_1_Cap1.int",
+      "bytes": 760,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_LowerGuard_MTall_2.int",
+      "bytes": 740,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_LowerGuard_MTall_2_Cap1.int",
+      "bytes": 760,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_LowerGuard_MTall_3.int",
+      "bytes": 740,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_LowerGuard_MTall_3_Cap1.int",
+      "bytes": 760,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_LowerGuard_MTall_4.int",
+      "bytes": 740,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_LowerGuard_MTall_4_Cap1.int",
+      "bytes": 760,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_LowerGuardIntro_MTall_0.int",
+      "bytes": 760,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_F_1.int",
+      "bytes": 1458,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_F_1_Mask1.int",
+      "bytes": 1510,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_F_2.int",
+      "bytes": 1458,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_F_2_Hat1.int",
+      "bytes": 1502,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_F_3.int",
+      "bytes": 3590,
+      "strings": 15
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_F_3_Hat1.int",
+      "bytes": 1502,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_F_4.int",
+      "bytes": 1462,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_MSmall_1.int",
+      "bytes": 2966,
+      "strings": 12
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_MSmall_1_Hat1.int",
+      "bytes": 1542,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_MSmall_1_Tower.int",
+      "bytes": 780,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_MTall_1.int",
+      "bytes": 5236,
+      "strings": 21
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_MTall_1_Hat1.int",
+      "bytes": 746,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_MTall_1_Mask1.int",
+      "bytes": 1526,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_MTall_2.int",
+      "bytes": 726,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_MTall_2_Hat1.int",
+      "bytes": 746,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_MTall_3.int",
+      "bytes": 726,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MiddleClass_MTall_3_Hat1.int",
+      "bytes": 746,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MusicO_Regent_MTall_1.int",
+      "bytes": 764,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_MusicOverseer_MTall_1.int",
+      "bytes": 1474,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Overseer_Base.int",
+      "bytes": 1430,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Overseer_MTall_1.int",
+      "bytes": 1426,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_OverseerHMaster_MTall_1.int",
+      "bytes": 734,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Prostitute_F_1.int",
+      "bytes": 710,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Prostitute_F_1_Mask1.int",
+      "bytes": 734,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Prostitute_F_2.int",
+      "bytes": 710,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Prostitute_F_2_Mask1.int",
+      "bytes": 734,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Prostitute_F_3.int",
+      "bytes": 710,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Prostitute_F_3_Mask1.int",
+      "bytes": 734,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Prostitute_F_4.int",
+      "bytes": 710,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Prostitute_F_4_Mask1.int",
+      "bytes": 734,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Prostitute_F_5.int",
+      "bytes": 710,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Prostitute_F_5_Mask1.int",
+      "bytes": 734,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_PrsnSewer.int",
+      "bytes": 1384,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Servant_F_1.int",
+      "bytes": 2172,
+      "strings": 9
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Servant_F_2.int",
+      "bytes": 686,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_SlackJaw_MTall_1.int",
+      "bytes": 1392,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Thug_Base.int",
+      "bytes": 2046,
+      "strings": 9
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Thug_MSmall_0.int",
+      "bytes": 696,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Thug_MSmall_1.int",
+      "bytes": 696,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Thug_MSmall_1_Hat1.int",
+      "bytes": 718,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Thug_MSmall_2.int",
+      "bytes": 696,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Thug_MSmall_2_Hat1.int",
+      "bytes": 716,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Thug_MSmall_3.int",
+      "bytes": 696,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Thug_MSmall_4.int",
+      "bytes": 698,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Thug_MSmall_5.int",
+      "bytes": 698,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Thug_MSmall_5_Hat.int",
+      "bytes": 714,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Thug_MSmall_6.int",
+      "bytes": 698,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Thug_MSmall_6_Hat1.int",
+      "bytes": 718,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Thug_MSmall_7.int",
+      "bytes": 698,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Thug_MSmall_7_Hat1.int",
+      "bytes": 718,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_ThugWhiskey_MSmall_1.int",
+      "bytes": 724,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_ThugWhiskey_MSmall_1_Hat1.int",
+      "bytes": 744,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_ThugWhiskey_MSmall_2.int",
+      "bytes": 724,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_ThugWhiskey_MSmall_2_Hat1.int",
+      "bytes": 744,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_ThugWhiskey_MSmall_3.int",
+      "bytes": 724,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_ThugWhiskey_MSmall_3_Hat1.int",
+      "bytes": 744,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_ThugWhiskey_MSmall_4.int",
+      "bytes": 724,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_ThugWhiskey_MSmall_4_Hat1.int",
+      "bytes": 744,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Weeper_Base.int",
+      "bytes": 690,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Weeper_FBase.int",
+      "bytes": 694,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Weeper_MSBase.int",
+      "bytes": 698,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_Weeper_MTBase.int",
+      "bytes": 698,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_WeeperAristo_F_1.int",
+      "bytes": 712,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_WeeperAristo_MTall_1.int",
+      "bytes": 726,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_WeeperCity_MSmall_1.int",
+      "bytes": 708,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_WeeperElite_MTall_1.int",
+      "bytes": 724,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_WeeperMiddle_F_1.int",
+      "bytes": 712,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_WeeperMiddle_F_2.int",
+      "bytes": 712,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_WeeperMiddle_MSmall_1.int",
+      "bytes": 732,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_WeeperMiddle_MTall_1.int",
+      "bytes": 728,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_WeeperThug_MSmall_1.int",
+      "bytes": 724,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Pwn_WeeperThug_MSmall_2.int",
+      "bytes": 724,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Race_MS.int",
+      "bytes": 3402,
+      "strings": 7
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/RewireTool_twk.int",
+      "bytes": 402,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/RPG.int",
+      "bytes": 39840,
+      "strings": 236
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Runes_twk.int",
+      "bytes": 649,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Scoring.INT",
+      "bytes": 5230,
+      "strings": 100
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/SecuritySystems_twk.int",
+      "bytes": 11960,
+      "strings": 52
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Settings.int",
+      "bytes": 12924,
+      "strings": 239
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Sewer_MS.int",
+      "bytes": 934,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Stores_Twk.int",
+      "bytes": 13362,
+      "strings": 108
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Streets_AbsInv.int",
+      "bytes": 2268,
+      "strings": 20
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Streets_MS.int",
+      "bytes": 2110,
+      "strings": 7
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Streets_Objectives.int",
+      "bytes": 6551,
+      "strings": 48
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Streets_Tweaks.int",
+      "bytes": 1442,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Streets_Twk.int",
+      "bytes": 8702,
+      "strings": 43
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/StreetSewer_AbsInv.int",
+      "bytes": 1548,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/StreetSewer_Twk.int",
+      "bytes": 4638,
+      "strings": 20
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/StreetsShared_MS.int",
+      "bytes": 228,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Subtitles.int",
+      "bytes": 21540,
+      "strings": 94
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Thief_MS_Tweak.int",
+      "bytes": 11622,
+      "strings": 40
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/tower_01_MS.int",
+      "bytes": 481,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Tower_AbstractInv_Assets.int",
+      "bytes": 1178,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Tower_AbstractInv_MS.int",
+      "bytes": 212,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Tower_Objectives.int",
+      "bytes": 6648,
+      "strings": 26
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Tower_Twk.int",
+      "bytes": 13130,
+      "strings": 47
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Tower_Twk_Abs.int",
+      "bytes": 4765,
+      "strings": 14
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Tutorials_twk.int",
+      "bytes": 8022,
+      "strings": 49
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Tutorials_twk_Abst.int",
+      "bytes": 3372,
+      "strings": 20
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_ChapterInfoList.int",
+      "bytes": 17306,
+      "strings": 51
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_EmptyHands.int",
+      "bytes": 121,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_EmptyHands_NPC.int",
+      "bytes": 257,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_InGameUI.int",
+      "bytes": 12007,
+      "strings": 210
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_Assassin.int",
+      "bytes": 1116,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_CityGuard.int",
+      "bytes": 669,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_CrossbowBase.int",
+      "bytes": 127,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_EliteGuard.int",
+      "bytes": 693,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_Executioner.int",
+      "bytes": 339,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_Generic.int",
+      "bytes": 386,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_GrenadeBase.int",
+      "bytes": 134,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_GrenadeCorvo.int",
+      "bytes": 135,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_HeartBase.int",
+      "bytes": 132,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_HeartCorvo.int",
+      "bytes": 274,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_LowerGuard.int",
+      "bytes": 138,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_NPC_Overseer.int",
+      "bytes": 6528,
+      "strings": 26
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_PistolBase.int",
+      "bytes": 125,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_PlayerSpecific.int",
+      "bytes": 1131,
+      "strings": 8
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_SlackJaw.int",
+      "bytes": 110,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_SpringRazor.int",
+      "bytes": 556,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_SpringRazorBase.int",
+      "bytes": 544,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_SwordBase.int",
+      "bytes": 124,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_SwordBase_NPC.int",
+      "bytes": 260,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_Tallboy.int",
+      "bytes": 3086,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_ThrowingHand.int",
+      "bytes": 135,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_Thug.int",
+      "bytes": 581,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/twk_inv_whiskeybottlebase.int",
+      "bytes": 140,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_WhiskeyBottleThug.int",
+      "bytes": 140,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Inv_Wolfhound.int",
+      "bytes": 352,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_MissionStats.int",
+      "bytes": 20520,
+      "strings": 157
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_NPCPlotSettings.int",
+      "bytes": 1955,
+      "strings": 16
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_AdmiralHavelock.int",
+      "bytes": 748,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_AntonSokolov.int",
+      "bytes": 2930,
+      "strings": 12
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Bartender.int",
+      "bytes": 708,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Boatman.int",
+      "bytes": 2156,
+      "strings": 9
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Boyle_Party.int",
+      "bytes": 24492,
+      "strings": 95
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Calista.int",
+      "bytes": 2900,
+      "strings": 12
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_CityGuard_Rape.int",
+      "bytes": 744,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Corvo.int",
+      "bytes": 3210,
+      "strings": 26
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_DefaultNPC.int",
+      "bytes": 772,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_DefaultPlayer.int",
+      "bytes": 6716,
+      "strings": 111
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_E3_CrazyDude.int",
+      "bytes": 726,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_E3_Noble.int",
+      "bytes": 706,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_E3_Weeper.int",
+      "bytes": 706,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Empress.int",
+      "bytes": 732,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Executioner.int",
+      "bytes": 1498,
+      "strings": 9
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_GuardCaptain.int",
+      "bytes": 1474,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_HubServantFemale.int",
+      "bytes": 728,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_JonathanRussel.int",
+      "bytes": 1512,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_LadyEmily.int",
+      "bytes": 1404,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_LadyEsmaBoyle.int",
+      "bytes": 726,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_LadyLydiaBoyle.int",
+      "bytes": 1486,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_LadyWaverlyBoyle.int",
+      "bytes": 738,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Lighthouse_Elites.int",
+      "bytes": 3876,
+      "strings": 15
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Lighthouse_Guards.int",
+      "bytes": 3862,
+      "strings": 15
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_LordPendleton.int",
+      "bytes": 736,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_LordRegent.int",
+      "bytes": 1478,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Martin_HUB.int",
+      "bytes": 726,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Martin_Prison.int",
+      "bytes": 738,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Outsider.int",
+      "bytes": 704,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_OverseerCampbell.int",
+      "bytes": 2330,
+      "strings": 9
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_OverseerMartin.int",
+      "bytes": 1452,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_PendletonBrother_A.int",
+      "bytes": 760,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_PendletonBrother_B.int",
+      "bytes": 760,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Piero.int",
+      "bytes": 2088,
+      "strings": 9
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Tallboy.int",
+      "bytes": 1466,
+      "strings": 6
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Test_Guard_OffDuty.int",
+      "bytes": 760,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_TestPawn_Farmer.int",
+      "bytes": 748,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_TestPawn_Merchant.int",
+      "bytes": 756,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_TestPawnBlueElite.int",
+      "bytes": 750,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_TestPawnBlueGuard.int",
+      "bytes": 756,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_TestPawnRedElite.int",
+      "bytes": 746,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_TestPawnRedGuard.int",
+      "bytes": 752,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_TestPawnYellowElite.int",
+      "bytes": 758,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_TestPawnYellowGuard.int",
+      "bytes": 764,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_Tower_Captain.int",
+      "bytes": 242,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Pawn_WolfHound.int",
+      "bytes": 2098,
+      "strings": 8
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Powers_DevouringSwarm.int",
+      "bytes": 117,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Powers_Possess.int",
+      "bytes": 225,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Proj_Arrows.int",
+      "bytes": 518,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Proj_Grenade.int",
+      "bytes": 866,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Proj_GrenadeBase.int",
+      "bytes": 944,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Proj_StickyGrenade.int",
+      "bytes": 1022,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Proj_ThrownObject.int",
+      "bytes": 207,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/twk_proj_whiskeybottle.int",
+      "bytes": 1018,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Projectiles.int",
+      "bytes": 4162,
+      "strings": 22
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_RatSwarm.int",
+      "bytes": 436,
+      "strings": 2
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_RiverKrust_Interactable.int",
+      "bytes": 196,
+      "strings": 1
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_UI_MainMenu.int",
+      "bytes": 770,
+      "strings": 8
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_UI_MissionStats.int",
+      "bytes": 240,
+      "strings": 5
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/Twk_Upgrades.int",
+      "bytes": 13044,
+      "strings": 102
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/usable_HoldToUse_twk.int",
+      "bytes": 2558,
+      "strings": 22
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/usable_twk.int",
+      "bytes": 9843,
+      "strings": 132
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/WallOfLight_twk.int",
+      "bytes": 485,
+      "strings": 4
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/WatchTower.int",
+      "bytes": 190,
+      "strings": 0
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/WatchTower_Twk.int",
+      "bytes": 568,
+      "strings": 3
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/WrittenNotes_Assets.int",
+      "bytes": 5790,
+      "strings": 26
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/WrittenNotes_twk.int",
+      "bytes": 319880,
+      "strings": 412
+    },
+    {
+      "path": "DishonoredGame/Localization/INT/ysaquet_Bridge.int",
+      "bytes": 1230,
+      "strings": 6
+    }
+  ]
+}

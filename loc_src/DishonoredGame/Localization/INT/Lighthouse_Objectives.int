@@ -1,0 +1,66 @@
+[Island_Obj DishonoredObjective]
+m_Description="Reach the Lighthouse"
+
+[Island_Obj:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Enter Kingsparrow Fort"
+m_Status=""
+
+[Island_Obj:DishonoredTask_Custom_10 DishonoredTask_Custom]
+m_Description="Reach the Lighthouse"
+m_Status=""
+
+[Island_Obj:DishonoredTask_Custom_11 DishonoredTask_Custom]
+m_Description="Enter the Lighthouse Elevator"
+m_Status=""
+
+[Island_Obj:DishonoredTask_Custom_15 DishonoredTask_Custom]
+m_Description="(Optional) Find Pendleton"
+m_Status=""
+
+[Island_Obj:DishonoredTask_Custom_16 DishonoredTask_Custom]
+m_Description="(Optional) Eliminate Pendleton"
+m_Status=""
+
+[Island_Obj:DishonoredTask_Custom_17 DishonoredTask_Custom]
+m_Description="(Optional) Eliminate Martin"
+m_Status=""
+
+[Island_Obj:DishonoredTask_Custom_18 DishonoredTask_Custom]
+m_Description="(Optional) Find Martin"
+m_Status=""
+
+[Island_Obj:DishonoredTask_Custom_8 DishonoredTask_Custom]
+m_Description="Ride with Samuel the Boatman one last time"
+m_Status=""
+
+[Island_Obj:DishonoredTask_Custom_9 DishonoredTask_Custom]
+m_Description="Enter the Gatehouse"
+m_Status=""
+
+[Lighthouse_Obj DishonoredObjective]
+m_Description="Rescue Emily"
+
+[Lighthouse_Obj:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="(Optional) Eliminate Admiral Havelock"
+m_Status=""
+
+[Lighthouse_Obj:DishonoredTask_Custom_12 DishonoredTask_Custom]
+m_Description="Enter the Lighthouse"
+m_Status=""
+
+[Lighthouse_Obj:DishonoredTask_Custom_13 DishonoredTask_Custom]
+m_Description="Find Martin, Pendleton and Havelock"
+m_Status=""
+
+[Lighthouse_Obj:DishonoredTask_Custom_14 DishonoredTask_Custom]
+m_Description="(Optional) Find Havelock"
+m_Status=""
+
+[Lighthouse_Obj:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Save Emily before she falls"
+m_Status=""
+
+[Lighthouse_Obj:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Rescue Emily"
+m_Status=""
+

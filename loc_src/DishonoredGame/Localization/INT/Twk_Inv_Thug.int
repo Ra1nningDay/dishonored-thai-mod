@@ -1,0 +1,12 @@
+[Thug.Twk_Inv_SwordThug:DisTweaks_InventoryItem_PlayerSpecific_1 DisTweaks_InventoryItem_PlayerSpecific]
+m_Name="Gang Cleaver "
+m_Description="A rough cleaver used by street bandits. This weapon hacks more than it slashes."
+
+[Thug.Twk_Inv_SwordThug_Player:pPlayerSpecific DisTweaks_InventoryItem_PlayerSpecific]
+m_Name="Gang Cleaver "
+m_Description="A rough cleaver used by street bandits. This weapon hacks more than it slashes."
+
+[Thug.Twk_Inv_SwordThugTall:DisTweaks_InventoryItem_PlayerSpecific_1 DisTweaks_InventoryItem_PlayerSpecific]
+m_Name=""
+m_Description=""
+

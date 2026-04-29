@@ -1,0 +1,5 @@
+[AbstractItems.Coins_AbsItm DisAbstractItem]
+m_ItemName="Coin"
+m_PluralItemName="Coins"
+m_Description="Lord Regent Minted Coins."
+

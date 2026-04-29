@@ -1,0 +1,262 @@
+[Twk_GFxMoviePlayerHUD DisTweaks_GFxMoviePlayerHUD]
+m_InteractionTexts[0]=""
+m_InteractionTexts[1]="`GBA_Jump`"
+m_InteractionTexts[2]="`GBA_Use`"
+m_InteractionTexts[3]="`GBA_Block` [Hold]"
+m_InteractionTexts[4]="`GBA_Primary`"
+m_InteractionTexts[5]="`GBA_Primary`"
+m_InteractionTexts[6]="`GBA_Block` + `GBA_Primary`"
+m_InteractionTexts[7]=""
+m_InteractionTexts[8]="`GBA_Use` Drop"
+m_InteractionTexts[9]="`GBA_Primary` Throw"
+m_InteractionTexts[10]="`GBA_Use` Drop"
+m_InteractionTexts[11]="`GBA_Primary` Throw"
+m_InteractionTexts[12]="`GBA_Use` Drop"
+m_InteractionTexts[13]="`GBA_Jump` Jump off"
+m_InteractionTexts[14]="`GBA_Use` Exit Keyhole"
+m_InteractionTexts[15]="Mash `GBA_Primary` !"
+m_InteractionTexts[16]="Mash `GBA_Primary` !"
+m_InteractionTexts[17]="`GBA_Zoom` Exit Spyglass"
+m_InteractionTexts[18]="`GBA_Use` Change zoom level"
+m_InteractionTexts[19]="Use `KEY_LStick` to lean"
+m_InteractionTexts[20]="`GBA_Use` Cancel Cooking"
+m_InteractionTexts[21]="`GBA_Secondary` End Bend Time"
+m_InteractionTexts[22]="`GBA_Use` Cancel Blink"
+m_InteractionTexts[23]="`GBA_Secondary` End Dark Vision"
+m_InteractionTexts[24]="`GBA_Use` Cancel Possess"
+m_InteractionTexts[25]="`GBA_Secondary` End Possess"
+m_InteractionTexts[26]=""
+m_InteractionTexts[27]="`GBA_Use` Use"
+m_InteractionTexts[28]=""
+m_InteractionTexts[29]="`GBA_Use` Talk"
+m_InteractionTexts[30]="`GBA_Use` Loot"
+m_InteractionTexts[31]="`GBA_Use` Loot"
+m_InteractionTexts[32]="Hold `GBA_Use` Carry"
+m_InteractionTexts[33]="`GBA_Use` Disarm & Loot"
+m_InteractionTexts_Gamepad[0]=""
+m_InteractionTexts_Gamepad[1]=""
+m_InteractionTexts_Gamepad[2]=""
+m_InteractionTexts_Gamepad[3]=""
+m_InteractionTexts_Gamepad[4]=""
+m_InteractionTexts_Gamepad[5]=""
+m_InteractionTexts_Gamepad[6]="`GBA_Lean_Gamepad`"
+m_InteractionTexts_Gamepad[7]=""
+m_InteractionTexts_Gamepad[8]=""
+m_InteractionTexts_Gamepad[9]=""
+m_InteractionTexts_Gamepad[10]=""
+m_InteractionTexts_Gamepad[11]=""
+m_InteractionTexts_Gamepad[12]=""
+m_InteractionTexts_Gamepad[13]=""
+m_InteractionTexts_Gamepad[14]="`KEY_B` Exit Keyhole"
+m_InteractionTexts_Gamepad[15]=""
+m_InteractionTexts_Gamepad[16]=""
+m_InteractionTexts_Gamepad[17]=""
+m_InteractionTexts_Gamepad[18]=""
+m_InteractionTexts_Gamepad[19]=""
+m_InteractionTexts_Gamepad[20]=""
+m_InteractionTexts_Gamepad[21]=""
+m_InteractionTexts_Gamepad[22]=""
+m_InteractionTexts_Gamepad[23]=""
+m_InteractionTexts_Gamepad[24]=""
+m_InteractionTexts_Gamepad[25]=""
+m_InteractionTexts_Gamepad[26]=""
+m_InteractionTexts_Gamepad[27]=""
+m_InteractionTexts_Gamepad[28]=""
+m_InteractionTexts_Gamepad[29]=""
+m_InteractionTexts_Gamepad[30]=""
+m_InteractionTexts_Gamepad[31]=""
+m_InteractionTexts_Gamepad[32]=""
+m_InteractionTexts_Gamepad[33]=""
+m_AdrenalineKillTexts[0]="`GBA_Block` + `GBA_Primary`"
+m_AdrenalineKillTexts[1]="`GBA_Block` + `GBA_Primary` or `GBA_Block` + Double `GBA_Primary`"
+m_AdrenalineKillTexts_Gamepad[0]="`GBA_Lean_Gamepad`"
+m_AdrenalineKillTexts_Gamepad[1]="`GBA_Lean_Gamepad` or Double `GBA_Lean_Gamepad`"
+m_RuneFoundMessage="`c/`t Runes found"
+m_BoneCharmFoundMessage="`c/`t Bone Charms found"
+m_PressKeyToReadChapterNoteMessage="Mission Clues updated<br />Press `GBA_Journal` to read"
+m_PressKeyToEquipBoneCharms="New Bone Charm added<br />Press `GBA_Journal` to equip"
+m_PressKeyToBuyPowers="New Rune added<br />Press `GBA_Journal` to acquire Powers"
+m_PressKeyToAdrenalineKill[0]="Hold `GBA_Block` and press `GBA_Primary` near an enemy<br />for Adrenaline Kill"
+m_PressKeyToAdrenalineKill[1]="Hold `GBA_Block` and press `GBA_Primary` near an enemy<br />for Adrenaline Kill, or hold `GBA_Block` and double tap `GBA_Primary`<br />for a Double Adrenaline Kill"
+m_PressKeyToAdrenalineKill_Gamepad[0]="Press `GBA_Lean_Gamepad` near an enemy for Adrenaline Kill"
+m_PressKeyToAdrenalineKill_Gamepad[1]="Press `GBA_Lean_Gamepad` near an enemy for Adrenaline Kill,<br />or double tap `GBA_Lean_Gamepad` for a Double Adrenaline Kill"
+m_NewObjectivePopupTitle="New Objective"
+m_UpdatedObjectivePopupTitle="Objective Updated"
+m_CompletedObjectivePopupTitle="Objective Completed"
+m_FailedObjectivePopupTitle="Objective Failed"
+
+[Twk_GFxMoviePlayerMenuBase DisTweaks_GFxMoviePlayerMenuBase]
+m_MissionSavePrefix="MISSION - "
+m_AutosavePrefix="AUTOSAVE - "
+m_QuicksavePrefix="QUICKSAVE - "
+m_CorruptedSave="Corrupted Save"
+m_DateFormat="month/day/year - hour:minute:second"
+m_SettingsCategory_General="General"
+m_SettingsSubCategory_GameplaySettings="Gameplay"
+m_SettingsSubCategory_HUDSettings="User Interface"
+m_SettingsCategory_Controls="Controls"
+m_SettingsSubCategory_KeyboardMapping="Keyboard Mapping"
+m_SettingsSubCategory_MouseSettings="Mouse Settings"
+m_SettingsSubCategory_GamepadSettings="Gamepad Settings"
+m_SettingsCategory_Graphics="Graphics"
+m_SettingsSubMenu_VideoSettings="Video Settings"
+m_SettingsCategory_System="System"
+m_SettingsSubMenu_DeviceSelection="Storage Device"
+m_SettingsCategory_Audio="Audio"
+m_GamepadMapping1[0]="Jump"
+m_GamepadMapping1[1]="Sneak Mode"
+m_GamepadMapping1[2]="Use/Sheathe Weapons (Hold)"
+m_GamepadMapping1[3]="Lean (Hold)/Adrenaline Kill"
+m_GamepadMapping1[4]="Pause"
+m_GamepadMapping1[5]="Journal"
+m_GamepadMapping1[6]="Quick-access Wheel (Hold)"
+m_GamepadMapping1[7]="Block/Parry"
+m_GamepadMapping1[8]="Gadget/Power"
+m_GamepadMapping1[9]="Sword Attack"
+m_GamepadMapping1[10]="Move"
+m_GamepadMapping1[11]="Sprint"
+m_GamepadMapping1[12]="Camera Look"
+m_GamepadMapping1[13]="Zoom"
+m_GamepadMapping1[14]="Favorite 1"
+m_GamepadMapping1[15]="Favorite 2"
+m_GamepadMapping1[16]="Favorite 3"
+m_GamepadMapping1[17]="Favorite 4/Potion"
+m_GamepadMapping2[0]="Jump"
+m_GamepadMapping2[1]="Sneak Mode"
+m_GamepadMapping2[2]="Use/Sheathe Weapons (Hold)"
+m_GamepadMapping2[3]="Lean (Hold)/Adrenaline Kill"
+m_GamepadMapping2[4]="Pause"
+m_GamepadMapping2[5]="Journal"
+m_GamepadMapping2[6]="Gadget/Power"
+m_GamepadMapping2[7]="Sword Attack"
+m_GamepadMapping2[8]="Quick-access Wheel (Hold)"
+m_GamepadMapping2[9]="Block/Parry"
+m_GamepadMapping2[10]="Move"
+m_GamepadMapping2[11]="Sprint"
+m_GamepadMapping2[12]="Camera Look"
+m_GamepadMapping2[13]="Zoom"
+m_GamepadMapping2[14]="Favorite 1"
+m_GamepadMapping2[15]="Favorite 2"
+m_GamepadMapping2[16]="Favorite 3"
+m_GamepadMapping2[17]="Favorite 4/Potion"
+m_GamepadMapping3[0]="Jump"
+m_GamepadMapping3[1]="Sneak Mode"
+m_GamepadMapping3[2]="Use/Sheathe Weapons (Hold)"
+m_GamepadMapping3[3]="Lean (Hold)/Adrenaline Kill"
+m_GamepadMapping3[4]="Pause"
+m_GamepadMapping3[5]="Journal"
+m_GamepadMapping3[6]="Block/Parry"
+m_GamepadMapping3[7]="Quick-access Wheel (Hold)"
+m_GamepadMapping3[8]="Gadget/Power"
+m_GamepadMapping3[9]="Sword Attack"
+m_GamepadMapping3[10]="Move"
+m_GamepadMapping3[11]="Sprint"
+m_GamepadMapping3[12]="Camera Look"
+m_GamepadMapping3[13]="Zoom"
+m_GamepadMapping3[14]="Favorite 1"
+m_GamepadMapping3[15]="Favorite 2"
+m_GamepadMapping3[16]="Favorite 3"
+m_GamepadMapping3[17]="Favorite 4/Potion"
+m_GamepadMapping4[0]="Use/Sheathe Weapons (Hold)"
+m_GamepadMapping4[1]="Lean (Hold)/Adrenaline Kill"
+m_GamepadMapping4[2]="Jump"
+m_GamepadMapping4[3]="Quick-access Wheel (Hold)"
+m_GamepadMapping4[4]="Pause"
+m_GamepadMapping4[5]="Journal"
+m_GamepadMapping4[6]="Sprint"
+m_GamepadMapping4[7]="Gadget/Power"
+m_GamepadMapping4[8]="Block/Parry"
+m_GamepadMapping4[9]="Sword Attack"
+m_GamepadMapping4[10]="Move"
+m_GamepadMapping4[11]="Sneak Mode"
+m_GamepadMapping4[12]="Camera Look"
+m_GamepadMapping4[13]="Zoom"
+m_GamepadMapping4[14]="Favorite 1"
+m_GamepadMapping4[15]="Favorite 2"
+m_GamepadMapping4[16]="Favorite 3"
+m_GamepadMapping4[17]="Favorite 4/Potion"
+
+[Twk_GFxMoviePlayerNote DisTweaks_GFxMoviePlayerNote]
+m_Maps[0].m_MapTitle=""
+m_Maps[1].m_MapTitle="The Estate District"
+m_Maps[1].m_Legend[0]=(m_Description="You are here")
+m_Maps[1].m_Legend[1]=(m_Description="Boyle Estate")
+m_Maps[2].m_MapTitle="Kaldwin Bridge"
+m_Maps[2].m_Legend[0]=(m_Description="You are here")
+m_Maps[2].m_Legend[1]=(m_Description="Southside Gate")
+m_Maps[2].m_Legend[2]=(m_Description="Drawbridge Way")
+m_Maps[2].m_Legend[3]=(m_Description="Midrow Substation")
+m_Maps[2].m_Legend[4]=(m_Description="North End")
+m_Maps[3].m_MapTitle="The Golden Cat"
+m_Maps[3].m_Legend[0]=(m_Description="You are here")
+m_Maps[3].m_Legend[1]=(m_Description="Golden Cat Main Entrance")
+m_Maps[3].m_Legend[2]=(m_Description="To Distillery District")
+m_Maps[4].m_MapTitle="The Golden Cat"
+m_Maps[4].m_Legend[0]=(m_Description="You are here")
+m_Maps[4].m_Legend[1]=(m_Description="Main Entrance")
+m_Maps[4].m_Legend[2]=(m_Description="Steam Room")
+m_Maps[4].m_Legend[3]=(m_Description="Silver Room")
+m_Maps[4].m_Legend[4]=(m_Description="Ivory Room")
+m_Maps[4].m_Legend[5]=(m_Description="2nd Floor")
+m_Maps[4].m_Legend[6]=(m_Description="Smoking Room")
+m_Maps[4].m_Legend[7]=(m_Description="Gold Room")
+m_Maps[4].m_Legend[8]=(m_Description="Madam's Office")
+m_Maps[4].m_Legend[9]=(m_Description="Dormitory")
+m_Maps[4].m_Legend[10]=(m_Description="3rd Floor")
+m_Maps[5].m_MapTitle="KingSparrow Lighthouse"
+m_Maps[5].m_Legend[0]=(m_Description="Current Location")
+m_Maps[5].m_Legend[1]=(m_Description="Lighthouse")
+m_Maps[5].m_Legend[2]=(m_Description="Kingsparrow Fort")
+m_Maps[6].m_MapTitle="Holger Square"
+m_Maps[6].m_Legend[0]=(m_Description="You are here")
+m_Maps[6].m_Legend[1]=(m_Description="Office of the High Overseer")
+m_Maps[6].m_Legend[2]=(m_Description="To Back Yard")
+m_Maps[7].m_MapTitle="High Overseer Office"
+m_Maps[7].m_Legend[0]=(m_Description="You are here")
+m_Maps[7].m_Legend[1]=(m_Description="To Holger Square")
+m_Maps[7].m_Legend[2]=(m_Description="Memorial Room")
+m_Maps[7].m_Legend[3]=(m_Description="Main Hall")
+m_Maps[7].m_Legend[4]=(m_Description="Memorial Room")
+m_Maps[7].m_Legend[5]=(m_Description="To Back Yard")
+m_Maps[7].m_Legend[6]=(m_Description="To Kennels")
+m_Maps[7].m_Legend[7]=(m_Description="Meeting Chamber")
+m_Maps[7].m_Legend[8]=(m_Description="Archive")
+m_Maps[7].m_Legend[9]=(m_Description="Interrogation Room")
+m_Maps[8].m_MapTitle="High Overseer Office"
+m_Maps[8].m_Legend[0]=(m_Description="You are here")
+m_Maps[8].m_Legend[1]=(m_Description="To Holger Square")
+m_Maps[8].m_Legend[2]=(m_Description="Memorial Room")
+m_Maps[8].m_Legend[3]=(m_Description="Main Hall")
+m_Maps[8].m_Legend[4]=(m_Description="Memorial Room")
+m_Maps[8].m_Legend[5]=(m_Description="To Back Yard")
+m_Maps[8].m_Legend[6]=(m_Description="To Kennels")
+m_Maps[8].m_Legend[7]=(m_Description="Meeting Chamber")
+m_Maps[8].m_Legend[8]=(m_Description="Archive")
+m_Maps[8].m_Legend[9]=(m_Description="Interrogation Room")
+m_Maps[9].m_MapTitle="Distillery District"
+m_Maps[9].m_Legend[0]=(m_Description="You are here")
+m_Maps[9].m_Legend[1]=(m_Description="To Holger Square")
+m_Maps[9].m_Legend[2]=(m_Description="To the Golden Cat")
+m_Maps[9].m_Legend[3]=(m_Description="To the Old Dunwall Distillery")
+m_Maps[9].m_Legend[4]=(m_Description="Clavering Blvd")
+m_Maps[10].m_MapTitle="Dunwall Tower"
+m_Maps[10].m_Legend[0]=(m_Description="You are here")
+m_Maps[10].m_Legend[1]=(m_Description="Entrance")
+m_Maps[10].m_Legend[2]=(m_Description="1st Floor")
+m_Maps[10].m_Legend[3]=(m_Description="2nd Floor")
+m_Maps[11].m_MapTitle="KingSparrow Lighthouse"
+m_Maps[11].m_Legend[0]=(m_Description="Current Location")
+m_Maps[11].m_Legend[1]=(m_Description="Lighthouse")
+m_Maps[11].m_Legend[2]=(m_Description="Kingsparrow Fort")
+m_Maps[12].m_MapTitle="KingSparrow Lighthouse"
+m_Maps[12].m_Legend[0]=(m_Description="Current Location")
+m_Maps[12].m_Legend[1]=(m_Description="Lighthouse")
+m_Maps[12].m_Legend[2]=(m_Description="Kingsparrow Fort")
+m_Maps[13].m_MapTitle="Dunwall Tower"
+m_Maps[13].m_Legend[0]=(m_Description="Entrance")
+m_Maps[13].m_Legend[1]=(m_Description="1st Floor")
+m_Maps[13].m_Legend[2]=(m_Description="2nd Floor")
+
+[Twk_GFxMoviePlayerPauseMenu DisTweaks_GFxMoviePlayerPauseMenu]
+m_PlayerDiedMessage="You have met your demise."
+

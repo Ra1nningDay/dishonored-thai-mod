@@ -1,0 +1,9 @@
+[Twk_GFxMoviePlayerMainMenu DisTweaks_GFxMoviePlayerMainMenu]
+m_NoProfileMessage="You are not signed in. In order to save progress, you will need to be signed in. Do you want to sign in now?"
+m_NoProfileChoiceOK="YES"
+m_NoProfileChoiceBack="NO"
+m_NoStorageDeviceMessage="You did not select a storage device, progress won't be saved. Continue? You can select a storage device in the options menu."
+m_NoStorageDeviceChoiceOK="OK"
+m_NoStorageDeviceChoiceBack="Back"
+m_GameInstallMessage="For an optimal experience, we recommend installing DISHONORED to your Xbox 360 Hard Drive. Complete installation requires 5GB of free space. See Getting Started in the manual for instructions on how to install the game to your Xbox 360 Hard Drive."
+m_GameInstallChoiceOK="OK"

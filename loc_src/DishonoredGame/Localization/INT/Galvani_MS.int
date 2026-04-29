@@ -1,0 +1,8 @@
+[hand_twk:DisTweaks_InteractableInterface_17 DisTweaks_InteractableInterface]
+m_Name="Limb"
+m_InteractText="`GBA_Use` Carry"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+

@@ -1,0 +1,104 @@
+[Ovrsr_GetBlackBook DishonoredObjective]
+m_Description="Locate Emily"
+
+[Ovrsr_GetBlackBook:DishonoredTask_Custom_12 DishonoredTask_Custom]
+m_Description="Take the blackmail journal from High Overseer Campbell"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell DishonoredObjective]
+m_Description="Eliminate High Overseer Campbell"
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Kill High Overseer Campbell"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Collect your equipment from Piero"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_10 DishonoredTask_Custom]
+m_Description="Get past the second Wall of Light"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_11 DishonoredTask_Custom]
+m_Description="(Optional) Use the Bottle Street alleys to get around the Walls of Light"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_13 DishonoredTask_Custom]
+m_Description="Deal With Martin's Guard So You Can Speak Safely"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_14 DishonoredTask_Custom]
+m_Description="Wait for Campbell and Curnow to enter the Meeting Chamber"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_15 DishonoredTask_Custom]
+m_Description="(Nonlethal) Find the Heretic's Brand in the Interrogation Room"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_16 DishonoredTask_Custom]
+m_Description="(Nonlethal) Use the Heretic's Brand on High Overseer Campbell"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_17 DishonoredTask_Custom]
+m_Description="(Nonlethal) Take Campbell's unconscious body to the chair in the Interrogation Room"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_18 DishonoredTask_Custom]
+m_Description="(Nonlethal) Render High Overseer Campbell unconscious."
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Pick up the sword and crossbow from Piero's workbench"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Travel with Samuel the Boatman to your first mission"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Get past the first Wall of Light"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_5 DishonoredTask_Custom]
+m_Description="Travel through the gate to Holger Square"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_6 DishonoredTask_Custom]
+m_Description="Find Campbell and Curnow in the High Overseer's Meeting Chamber"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_7 DishonoredTask_Custom]
+m_Description="(Optional) Poison one or both of the glasses in the Meeting Chamber"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_8 DishonoredTask_Custom]
+m_Description="Speak With Overseer Martin in Holger Square"
+m_Status=""
+
+[Ovrsr_KillOverseerCambell:DishonoredTask_Custom_9 DishonoredTask_Custom]
+m_Description="Use the release lever to unlock Overseer Martin"
+m_Status=""
+
+[Ovrsr_SpareCurnow DishonoredObjective]
+m_Description="(Optional) Spare Captain Curnow"
+
+[Ovrsr_SpareCurnow:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Inform Callista that Captain Curnow has survived the plot against him"
+m_Status=""
+
+[Ovrsr_SpareCurnow:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Take Captain Curnow's unconscious body to a safe location"
+m_Status=""
+
+[Ovrsr_SpareCurnow:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Ensure Captain Curnow survives his visit to the Office of the High Overseer"
+m_Status=""
+
+[Ovrsr_SpareOvrsrCambell DishonoredObjective]
+m_Description="(Nonlethal) The Heretic's Brand"
+
+[Ovrsr_SpareOvrsrCambell:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Search the Archive for information on the Heretic's Brand, a tool for casting out Overseers"
+m_Status=""
+

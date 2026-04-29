@@ -1,0 +1,34 @@
+[AG_Tower_Confession_NP DisAbstractItemAudioLog]
+m_ItemName="Regent Confession"
+m_PluralItemName=""
+m_Description="The Lord Regent is conflicted and feels guilty over his "Poverty Eradication Plan" and the way it backfired."
+
+[TowerReturn_Notes_Granny DisAbstractItem]
+m_ItemName="Dearie"
+m_PluralItemName=""
+m_Description="Oh, dearie, dearie. Down in the cellar, so dreary. Why won't you come out to see me? When you were here, we made them scream, didn't we? Come back to visit and I'll give you another present, carved and shiny. You aren't much in the way of proper conversation, mind you, but I do love to watch you work. Come back and I'll tell you stories, such stories.\n\nYour dear Granny"
+
+[TowerReturn_Notes_Hocking DisAbstractItem]
+m_ItemName="Off-limits"
+m_PluralItemName=""
+m_Description="Captain Briarmont, \nI must ask you to speak with one of your men. Corporal Keyes reports to you, I believe. According to the morning duty officer, Keyes has been making his way to the basement, meeting with the Royal Interrogator. I have no idea what they discuss, but it's been reported that Keyes has an interest in the occult. Either way, I'm not an Overseer, so I don't give a fig for how he spends his time when he's not on duty. But keep him away from the torturer. The basement is off-limits to our men.\n\n--Major Hocking"
+
+[TowerReturn_Notes_LosingSupport DisAbstractItem]
+m_ItemName="Losing Support"
+m_PluralItemName=""
+m_Description="Lord Regent,\n\nSince we've lost the financial support of the Boyle family, things are dire and we've had to make major cuts. The patrol boats stationed in the Wrenhaven around the Tower have been redeployed to Northbank, to protect the few food shipments still trickling in from the farmlands outside Dunwall.\n\nSir, I'm warning you now, this means that the approach to the Tower from through Water Lock is now exposed. It's unlikely that an attack would come from the river, but I know how you worry.\n\nIronically, there's one thing working in our favor: Since the Water Lock malfunctioned last month, that idiot who maintains the moat flow controls hasn't been able to repair it, and with Sokolov missing, no one else is sure how to get the blasted thing working again. So anyone conducting an assault from the river would have to climb up the pipes in the Water Lock, which is hard to imagine. \n\n--General Tobias"
+
+[TowerReturn_Notes_NotSignedMissing DisAbstractItem]
+m_ItemName="Lady Boyle Missing"
+m_PluralItemName=""
+m_Description="Lord Regent,\nOur search for the missing Lady Boyle continues with limited results. No one seems to know what happened to her, though there was a rumor circulating that she left the party by boat. It seems unlikely, but in any case the witness in question saw nothing more, so even that lead went cold.\n\nI know Lady Boyle is dear to you. Rest assured we will redouble our efforts to locate her. \n\nCaptain Galloway"
+
+[TowerReturn_Notes_SignedMissing DisAbstractItem]
+m_ItemName="Lady Boyle Missing"
+m_PluralItemName=""
+m_Description="Lord Regent,\nOur search for the missing Lady Boyle continues with limited results. No one seems to know what happened to her, though there was a rumor circulating that she left the party by boat. It seems unlikely, but in any case the witness in question saw nothing more, so even that lead went cold.\n\nAlso, it's undoubtedly not worth your time and I hesitate to even mention it, but apparently on the night of the Boyle Party someone signed the guestbook as "Corvo Attano". It must be a perverse joke, surely. However, you asked to be notified of all such matters, and in truth we never located the Royal Protector's body, so I thought it best to bring it to your attention. Sorry for troubling you with this matter. \n\nI know Lady Boyle is dear to you. Rest assured we will redouble our efforts to locate her. \n\nCaptain Galloway"
+
+[TowerReturn_Notes_Worship DisAbstractItem]
+m_ItemName="Overseer Chant"
+m_PluralItemName=""
+m_Description="Restrict an errant mind before it becomes fractious and divided. Can two enemies occupy the same body? No, for the first will direct it one way, and the second another, until they stumble into a ditch. Likewise, two contrary thoughts cannot long abide in a man's mind, or he will become weak-willed and subject to any heresy. Restrict the lying tongue that is like a spark in a man's mouth. It is such a little thing, yet from one spark an entire city may burn to the ground. The father of a lie will suffer a punishment compounded by each person relayed it. Restrict roving feet that love to trespass. They pay no heed to the boundary stones of other men's fields. They wander into foreign lands, only to return with their soles blackened by iniquity. \n"

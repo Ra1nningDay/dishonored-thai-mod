@@ -1,0 +1,38 @@
+[TheWorld:PersistentLevel.Main_Sequence.DisSeqAct_SetTutorialMessage_0 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Your mana is depleted. Some mana will regenerate over time. Find Spiritual Remedies to fully replenish."
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.DisSeqAct_SetTutorialMessage_1 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="To use Blink to climb, aim the power at the edge of a roof, ledge or other high surface."
+m_TutorialMessage_Gamepad="To use Blink to climb, aim the power at the edge of a roof, ledge or other high surface."
+
+[TheWorld:PersistentLevel.Main_Sequence.DisSeqAct_UpdateTaskTarget_0 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Strange Gravity"
+
+[TheWorld:PersistentLevel.Main_Sequence.Outsider_Intro_Blink.DisSeqAct_SetTutorialMessage_0 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Hold `GBA_Wheel` to open Quick-access Wheel and equip Blink"
+m_TutorialMessage_Gamepad="Hold `GBA_Wheel` to open Quick-access Wheel and equip Blink"
+
+[TheWorld:PersistentLevel.Main_Sequence.Outsider_Intro_Blink.DisSeqAct_SetTutorialMessage_1 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Hold `GBA_Secondary` to aim Blink. Release `GBA_Secondary` to use.  "
+m_TutorialMessage_Gamepad="Hold `GBA_Secondary` to aim Blink. Release `GBA_Secondary` to use.  "
+
+[TheWorld:PersistentLevel.Main_Sequence.Outsider_Intro_Blink.DisSeqAct_SetTutorialMessage_2 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Hold `GBA_Wheel` to open Quick-access Wheel and equip Blink"
+m_TutorialMessage_Gamepad="Hold `GBA_Wheel` to open Quick-access Wheel and equip Blink"
+
+[TheWorld:PersistentLevel.Main_Sequence.Outsider_Intro_Blink.DisSeqAct_UpdateTaskTarget_0 DisSeqAct_UpdateTaskTarget]
+m_TargetName=""
+
+[TheWorld:PersistentLevel.Main_Sequence.Outsider_Intro_Blink.DisSeqAct_UpdateTaskTarget_1 DisSeqAct_UpdateTaskTarget]
+m_TargetName="The Outsider"
+
+[TheWorld:PersistentLevel.Main_Sequence.Outsider_Intro_Blink.DisSeqAct_UpdateTaskTarget_2 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Leap of Faith"
+
+[TheWorld:PersistentLevel.Main_Sequence.Outsider_Intro_Blink.DisSeqAct_UpdateTaskTarget_3 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Watch Your Step"
+
+[TheWorld:PersistentLevel.Main_Sequence.Outsider_Intro_Blink.DisSeqAct_UpdateTaskTarget_4 DisSeqAct_UpdateTaskTarget]
+m_TargetName="A Bit of A Challenge"
+

@@ -1,0 +1,183 @@
+[STREETS1.Optional_GrannyRagsHook DishonoredObjective]
+m_Description="(Optional) Granny Rags"
+
+[STREETS1.Optional_GrannyRagsHook:DishonoredTask_Custom_8 DishonoredTask_Custom]
+m_Description="Talk to Granny Rags in her apartment"
+m_Status=""
+
+[STREETS1.Optional_HelpGrannyRags DishonoredObjective]
+m_Description="(Optional) Gentlemen Callers"
+
+[STREETS1.Optional_HelpGrannyRags:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Collect your gift from Granny Rags"
+m_Status=""
+
+[STREETS1.Optional_HelpGrannyRags:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Break into Dr. Galvani's Flat on Clavering Boulevard"
+m_Status=""
+
+[STREETS1.Optional_HelpGrannyRags:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Revisit Granny Rags"
+m_Status=""
+
+[STREETS1.Optional_HelpGrannyRags:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Contaminate the Bottle Street Gang's Bootleg Elixir with plague"
+m_Status=""
+
+[STREETS1.Optional_HelpGrannyRags:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Visit Granny Rags for your gift"
+m_Status=""
+
+[STREETS1.Optional_HelpGrannyRags:DishonoredTask_Custom_5 DishonoredTask_Custom]
+m_Description="Deal with Granny's gentlemen callers"
+m_Status=""
+
+[STREETS1.Optional_HelpGrannyRags:DishonoredTask_Custom_6 DishonoredTask_Custom]
+m_Description="Search for a sample of infected rat viscera"
+m_Status=""
+
+[STREETS1.Optional_HelpGrannyRags:DishonoredTask_Custom_7 DishonoredTask_Custom]
+m_Description="Revisit Granny Rags"
+m_Status=""
+
+[STREETS1.Optional_HelpGrannyRags:DishonoredTask_Custom_8 DishonoredTask_Custom]
+m_Description="Collect your gift from Granny Rags"
+m_Status=""
+
+[STREETS1.Strt1Obj_ReturnToSamuel DishonoredObjective]
+m_Description="Return to Samuel"
+
+[STREETS1.Strt1Obj_ReturnToSamuel:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Meet Samuel The Boatman in the Overseer back yard."
+m_Status=""
+
+[STREETS2.Meet_Slackjaw DishonoredObjective]
+m_Description="(Optional) Slackjaw"
+
+[STREETS2.Meet_Slackjaw:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="(Optional) Meet with Slackjaw in the Distillery"
+m_Status=""
+
+[STREETS2.Objective_ReturnToSamuel DishonoredObjective]
+m_Description="Return to Samuel"
+
+[STREETS2.Objective_ReturnToSamuel:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Meet Emily and Samuel at the boat"
+m_Status=""
+
+[STREETS2.Optional_Informant DishonoredObjective]
+m_Description="(Optional) Slackjaw's Missing Man, Crowley"
+
+[STREETS2.Optional_Informant:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="(Optional) Enter Dr. Galvani's offices"
+m_Status=""
+
+[STREETS2.Optional_Informant:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="(Optional) Locate Crowley"
+m_Status=""
+
+[STREETS2.Optional_Informant:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="(Optional) Search for Clues Near Crowley's Body"
+m_Status=""
+
+[STREETS2.Optional_Informant:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="(Optional) Return the audiograph to Slackjaw"
+m_Status=""
+
+[STREETS3.Strt3Obj_HelpGranny DishonoredObjective]
+m_Description="(Optional) Help Granny Cook Slackjaw"
+
+[STREETS3.Strt3Obj_HelpGranny:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Talk to Granny"
+m_Status=""
+
+[STREETS3.Strt3Obj_HelpGranny:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Get Granny's key"
+m_Status=""
+
+[STREETS3.Strt3Obj_HelpGranny:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Incapacitate Slackjaw"
+m_Status=""
+
+[STREETS3.Strt3Obj_HelpGranny:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Put Slackjaw in the tub"
+m_Status=""
+
+[STREETS3.Strt3Obj_HelpGranny:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Unlock Slackjaw"
+m_Status=""
+
+[STREETS3.Strt3Obj_HelpGranny:DishonoredTask_Custom_5 DishonoredTask_Custom]
+m_Description="Get your gift from Granny"
+m_Status=""
+
+[STREETS3.Strt3Obj_HelpSlackjaw DishonoredObjective]
+m_Description="(Optional) Help Slackjaw"
+
+[STREETS3.Strt3Obj_HelpSlackjaw:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Find Granny's cameo"
+m_Status=""
+
+[STREETS3.Strt3Obj_HelpSlackjaw:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Destroy Granny's cameo in the furnance"
+m_Status=""
+
+[STREETS3.Strt3Obj_HelpSlackjaw:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Defeat Granny one last time"
+m_Status=""
+
+[STREETS3.Strt3Obj_HelpSlackjaw:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Get Granny's shackle key"
+m_Status=""
+
+[STREETS3.Strt3Obj_HelpSlackjaw:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Unlock Slackjaw"
+m_Status=""
+
+[STREETS3.Strt3Obj_HelpSlackjaw:DishonoredTask_Custom_6 DishonoredTask_Custom]
+m_Description="Talk to Slackjaw"
+m_Status=""
+
+[STREETS3.StrtSewerObj_GetToPub DishonoredObjective]
+m_Description="Return to the Hound Pits Pub"
+
+[STREETS3.StrtSewerObj_GetToPub:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Find the Sewer Master Key"
+m_Status=""
+
+[STREETS3.StrtSewerObj_GetToPub:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Find a way through the sewer to the pub"
+m_Status=""
+
+[STREETS3.StrtSewerObj_GetToPub:DishonoredTask_Custom_14 DishonoredTask_Custom]
+m_Description="(Optional) Search Granny's lair for a way to destroy her"
+m_Status=""
+
+[STREETS3.StrtSewerObj_GetToPub:DishonoredTask_Custom_15 DishonoredTask_Custom]
+m_Description="(Optional) Find Granny's Cameo"
+m_Status=""
+
+[STREETS3.StrtSewerObj_GetToPub:DishonoredTask_Custom_16 DishonoredTask_Custom]
+m_Description="(Optional) Destroy Granny's cameo in the furance"
+m_Status=""
+
+[STREETS3.StrtSewerObj_GetToPub:DishonoredTask_Custom_17 DishonoredTask_Custom]
+m_Description="(Optional) Defeat Granny for the last time. "
+m_Status=""
+
+[STREETS3.StrtSewerObj_GetToPub:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Unlock Sewer Gate"
+m_Status=""
+
+[STREETS3.StrtSewerObj_GetToPub:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Return to the Sewer Gate"
+m_Status=""
+
+[STREETS3.StrtSewerObj_GetToPub:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Get the Sewer Master Key From Granny"
+m_Status=""
+
+[STREETS3.StrtSewerObj_GetToPub:DishonoredTask_Custom_5 DishonoredTask_Custom]
+m_Description="Travel to the Old Port District"
+m_Status=""
+

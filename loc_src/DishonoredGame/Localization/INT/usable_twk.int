@@ -1,0 +1,293 @@
+[Account_ledger_twk:DisTweaks_InteractableInterface_11 DisTweaks_InteractableInterface]
+m_Name="Book"
+m_InteractText="`GBA_Use` Use"
+
+[attic_entrance_door_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Close")
+m_UnlockInteractText="`GBA_Use` Unlock"
+m_LockedMessage="This locker is locked"
+
+[attic_entrance_door_twk:DisTweaks_InteractableInterface_5 DisTweaks_InteractableInterface]
+m_Name="Door"
+m_InteractText="`GBA_Use` Open"
+
+[AudioGraphPlayer_Twk DisTweaks_AudioLogPlayer]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Stop the audiograph")
+
+[AudioGraphPlayer_Twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Audiograph Player"
+m_InteractText="`GBA_Use` Use"
+
+[bathtub_01_twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Bathtub"
+m_InteractText="`GBA_Use` Drink"
+
+[brewery_01_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Close")
+m_UnlockInteractText="`GBA_Use` Unlock"
+m_LockedMessage="This locker is locked"
+
+[brewery_01_twk:DisTweaks_InteractableInterface_5 DisTweaks_InteractableInterface]
+m_Name="Brewery"
+m_InteractText="`GBA_Use` Open"
+
+[brothel_shutter_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Close")
+m_UnlockInteractText="`GBA_Use` Unlock"
+m_LockedMessage="Locked. You need the `k"
+
+[brothel_shutter_twk:DisTweaks_InteractableInterface_5 DisTweaks_InteractableInterface]
+m_Name="Shutter"
+m_InteractText="`GBA_Use` Open"
+
+[candle_flame_01_twk:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="Candles"
+m_InteractText="`GBA_Use` Blow"
+
+[Chest_01_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Close")
+
+[Chest_01_twk:DisTweaks_InteractableInterface_4 DisTweaks_InteractableInterface]
+m_Name="Chest"
+m_InteractText="`GBA_Use` Open"
+
+[combination_lock_01_twk:DisTweaks_InteractableInterface_6 DisTweaks_InteractableInterface]
+m_Name="Combination Lock"
+m_InteractText="`GBA_Use` Turn"
+
+[crossbow_box_01_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Close")
+
+[crossbow_box_01_twk:DisTweaks_InteractableInterface_5 DisTweaks_InteractableInterface]
+m_Name="Box"
+m_InteractText="`GBA_Use` Open"
+
+[drill_01_twk DisTweaks_UsableObject]
+m_UnlockInteractText="`GBA_Use` Unlock"
+m_LockedMessage="This locker is locked"
+
+[drill_01_twk:DisTweaks_InteractableInterface_5 DisTweaks_InteractableInterface]
+m_Name="Drill"
+m_InteractText="`GBA_Use` Use"
+
+[DrinkCarousel_twk:DisTweaks_InteractableInterface_13 DisTweaks_InteractableInterface]
+m_Name="Drink Carousel"
+m_InteractText="`GBA_Use` Turn"
+
+[fountain_02_twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Fountain"
+m_InteractText="`GBA_Use` Drink"
+
+[foutain_03_twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Sparkling Wine Fountain"
+m_InteractText="`GBA_Use` Drink"
+
+[GenericSwitch_twk:DisTweaks_InteractableInterface_0 DisTweaks_InteractableInterface]
+m_Name="Switch"
+m_InteractText="`GBA_Use` Use"
+
+[globe_01_twk:DisTweaks_InteractableInterface_8 DisTweaks_InteractableInterface]
+m_Name="Globe"
+m_InteractText="`GBA_Use` Use"
+
+[grindstone_01_twk DisTweaks_UsableObject]
+m_UnlockInteractText="`GBA_Use` Unlock"
+m_LockedMessage="This locker is locked"
+
+[grindstone_01_twk:DisTweaks_InteractableInterface_5 DisTweaks_InteractableInterface]
+m_Name="Grindstone"
+m_InteractText="`GBA_Use` Use"
+
+[guard_booth_hatch_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Close")
+
+[guard_booth_hatch_twk:DisTweaks_InteractableInterface_15 DisTweaks_InteractableInterface]
+m_Name="Hatch"
+m_InteractText="`GBA_Use` Open"
+
+[hammam_foutain_wall_twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Fountain"
+m_InteractText="`GBA_Use` Drink"
+
+[hand_drawn_beer_01_twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Bar Tap"
+m_InteractText="`GBA_Use` Use"
+
+[harp_01_twk:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="Harp"
+m_InteractText="`GBA_Use` Play"
+
+[key_hole_01_twk:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="Keyhole"
+m_InteractText="`GBA_Use` Open"
+
+[lever_01_twk DisTweaks_UsableObject]
+m_UnlockInteractText="`GBA_Use` Unlock"
+m_LockedMessage=""
+
+[lever_01_twk:DisTweaks_InteractableInterface_0 DisTweaks_InteractableInterface]
+m_Name="Switch"
+m_InteractText="`GBA_Use` Use"
+
+[lever_rich_01_twk:DisTweaks_InteractableInterface_0 DisTweaks_InteractableInterface]
+m_Name="Switch"
+m_InteractText="`GBA_Use` Use"
+
+[lever_rich_02_twk:DisTweaks_InteractableInterface_0 DisTweaks_InteractableInterface]
+m_Name="Switch"
+m_InteractText="`GBA_Use` Use"
+
+[locker_metal_01_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Close")
+
+[locker_metal_01_twk:DisTweaks_InteractableInterface_5 DisTweaks_InteractableInterface]
+m_Name="Locker"
+m_InteractText="`GBA_Use` Open"
+
+[metal_chest_01_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Close")
+
+[metal_chest_01_twk:DisTweaks_InteractableInterface_5 DisTweaks_InteractableInterface]
+m_Name="Cabinet"
+m_InteractText="`GBA_Use` Open"
+
+[metal_highchest_01_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Close")
+
+[metal_highchest_01_twk:DisTweaks_InteractableInterface_5 DisTweaks_InteractableInterface]
+m_Name="Locker"
+m_InteractText="`GBA_Use` Open"
+
+[Microscope_twk DisTweaks_AbstractItemPickupNote]
+m_PressKeyToReadMessage=""
+m_OnPickupMessage=""
+m_SingleItemPickupMessage=""
+
+[Microscope_twk:DisTweaks_Interactable_PickupBase_0 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText=""
+m_Name="Microscope"
+m_InteractText="`GBA_Use` Use"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[piano_01_clavier_twk:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="Piano"
+m_InteractText="`GBA_Use` Play"
+
+[rich_sink_01_twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Sink"
+m_InteractText="`GBA_Use` Drink"
+
+[safe_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Close")
+m_LockedMessage="Combination Required"
+
+[safe_twk:DisTweaks_InteractableInterface_6 DisTweaks_InteractableInterface]
+m_Name="Safe"
+m_InteractText="`GBA_Use` Open"
+
+[secretary_desk_01_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Close")
+
+[secretary_desk_01_twk:DisTweaks_InteractableInterface_5 DisTweaks_InteractableInterface]
+m_Name="Desk"
+m_InteractText="`GBA_Use` Open"
+
+[SewerPlate_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Close")
+m_UnlockInteractText="`GBA_Use` Unlock"
+m_LockedMessage=""
+
+[SewerPlate_twk:DisTweaks_InteractableInterface_7 DisTweaks_InteractableInterface]
+m_Name="Sewer Plate"
+m_InteractText="`GBA_Use` Open"
+
+[SewerPlate_valve_twk:DisTweaks_InteractableInterface_8 DisTweaks_InteractableInterface]
+m_Name="Crank Wheel"
+m_InteractText="Hold `GBA_Use` Turn"
+
+[shop_rotisserie_01_twk:DisTweaks_InteractableInterface_8 DisTweaks_InteractableInterface]
+m_Name="Wheel"
+m_InteractText="`GBA_Use` Turn"
+
+[sink_01_twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Sink"
+m_InteractText="`GBA_Use` Drink"
+
+[still_01_twk:DisTweaks_InteractableInterface_8 DisTweaks_InteractableInterface]
+m_Name="Valve"
+m_InteractText="`GBA_Use` Use"
+
+[toilet_01_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Open")
+
+[toilet_01_twk:DisTweaks_InteractableInterface_9 DisTweaks_InteractableInterface]
+m_Name="Toilet"
+m_InteractText="`GBA_Use` Close"
+
+[torture_generator_twk DisTweaks_UsableObject]
+m_UnlockInteractText="`GBA_Use` Unlock"
+m_LockedMessage="This lever can't be used right now"
+
+[torture_generator_twk:DisTweaks_InteractableInterface_5 DisTweaks_InteractableInterface]
+m_Name="Lever"
+m_InteractText="`GBA_Use` Use"
+
+[trash_bin_01_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Close")
+
+[trash_bin_01_twk:DisTweaks_InteractableInterface_10 DisTweaks_InteractableInterface]
+m_Name="Trash Bin"
+m_InteractText="`GBA_Use` Open"
+
+[triggering_book_01_twk:DisTweaks_InteractableInterface_11 DisTweaks_InteractableInterface]
+m_Name="Fake Book"
+m_InteractText="`GBA_Use` Use"
+
+[trunk_01_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Close")
+
+[trunk_01_twk:DisTweaks_InteractableInterface_5 DisTweaks_InteractableInterface]
+m_Name="Trunk"
+m_InteractText="`GBA_Use` Open"
+
+[UsableObject_twk DisTweaks_UsableObject]
+m_UnlockInteractText="`GBA_Use` Unlock"
+m_LockedMessage="`k needed"
+m_UnauthorizedMessage=""
+m_FocusMessage=""
+m_FocusLockedMessage=""
+
+[UsableObject_twk:DisTweaks_InteractableInterface_11 DisTweaks_InteractableInterface]
+m_Name="[Name]"
+m_InteractText="`GBA_Use` Open"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[vise_01_twk DisTweaks_UsableObject]
+m_UnlockInteractText="`GBA_Use` Unlock"
+m_LockedMessage="This locker is locked"
+
+[vise_01_twk:DisTweaks_InteractableInterface_5 DisTweaks_InteractableInterface]
+m_Name="Vise"
+m_InteractText="`GBA_Use` Use"
+
+[wall_lever_01_twk:DisTweaks_InteractableInterface_0 DisTweaks_InteractableInterface]
+m_Name="Switch"
+m_InteractText="`GBA_Use` Use"
+
+[Wardrobe_twk DisTweaks_UsableObject]
+m_Stages[1]=(m_InteractTextOverride="`GBA_Use` Close")
+
+[Wardrobe_twk:DisTweaks_InteractableInterface_12 DisTweaks_InteractableInterface]
+m_Name="Wardrobe"
+m_InteractText="`GBA_Use` Open"
+
+[wheel_01_twk:DisTweaks_InteractableInterface_8 DisTweaks_InteractableInterface]
+m_Name="Wheel"
+m_InteractText="Hold `GBA_Use` Turn"
+

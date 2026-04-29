@@ -1,0 +1,28 @@
+[Twk_NPCPlotSettings_CorpseCleanUpDisabled DisTweaks_NPCPlotSettings]
+m_PlotSettings.m_GameOverWhenHostileToPlayer.m_ScreenMessage="The Loyalist Conspiracy is dissolved due to irreconcilable hostilities"
+m_PlotSettings.m_GameOverWhenDead.m_ScreenMessage="The Loyalist Conspiracy is dissolved"
+m_PlotSettings.m_GameOverWhenPossessedByPlayer.m_ScreenMessage="The Loyalist Conspiracy is dissolved due to irreconcilable hostilities"
+
+[Twk_NPCPlotSettings_Emily DisTweaks_NPCPlotSettings]
+m_PlotSettings.m_GameOverWhenHostileToPlayer.m_ScreenMessage="Irreconcilable Hostilities"
+m_PlotSettings.m_GameOverWhenDead.m_ScreenMessage="You killed Emily"
+m_PlotSettings.m_GameOverWhenPossessedByPlayer.m_ScreenMessage="This shouldn't be displayed"
+
+[Twk_NPCPlotSettings_Empress DisTweaks_NPCPlotSettings]
+m_PlotSettings.m_GameOverWhenHostileToPlayer.m_ScreenMessage="Irreconcilable Hostilities"
+m_PlotSettings.m_GameOverWhenDead.m_ScreenMessage="You killed the Empress"
+m_PlotSettings.m_GameOverWhenPossessedByPlayer.m_ScreenMessage="This shouldn't be displayed"
+
+[Twk_NPCPlotSettings_GenericCritical DisTweaks_NPCPlotSettings]
+m_PlotSettings.m_GameOverWhenDead.m_ScreenMessage="You committed a capital offense"
+
+[Twk_NPCPlotSettings_PlotCritical DisTweaks_NPCPlotSettings]
+m_PlotSettings.m_GameOverWhenHostileToPlayer.m_ScreenMessage="The Loyalist Conspiracy is dissolved due to irreconcilable hostilities"
+m_PlotSettings.m_GameOverWhenDead.m_ScreenMessage="The Loyalist Conspiracy is dissolved"
+m_PlotSettings.m_GameOverWhenPossessedByPlayer.m_ScreenMessage="The Loyalist Conspiracy is dissolved due to irreconcilable hostilities"
+
+[Twk_NPCPlotSettings_Samuel DisTweaks_NPCPlotSettings]
+m_PlotSettings.m_GameOverWhenHostileToPlayer.m_ScreenMessage="Irreconcilable Hostilities"
+m_PlotSettings.m_GameOverWhenDead.m_ScreenMessage="Samuel is Dead"
+m_PlotSettings.m_GameOverWhenPossessedByPlayer.m_ScreenMessage="Irreconcilable Hostilities"
+

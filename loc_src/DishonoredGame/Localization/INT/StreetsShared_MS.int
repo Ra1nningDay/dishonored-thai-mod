@@ -1,0 +1,8 @@
+[Chains.Climbable_chain_NonFixed_900_Twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Chain"
+m_InteractText="`GBA_Use` Grab"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+

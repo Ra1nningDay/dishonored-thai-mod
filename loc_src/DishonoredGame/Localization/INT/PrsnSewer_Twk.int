@@ -1,0 +1,71 @@
+[CorvosGear_twk:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="Special Equipment"
+m_InteractText=" `GBA_Use` Pick Up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[DeadGuyWheel_Twk DisTweaks_UsableObject]
+m_LockedMessage="A corpse is blocking the wheel."
+
+[DeadGuyWheel_Twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Crank Wheel"
+m_InteractText="Hold `GBA_Use` Turn"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[LTD_PrsnSewerToPrison_twk DisTweaks_UsableObject]
+m_UnlockInteractText="`GBA_Use` Unlock"
+m_LockedMessage="Locked. You need the `k"
+m_UnauthorizedMessage=""
+m_FocusMessage=""
+m_FocusLockedMessage=""
+
+[LTD_PrsnSewerToPrison_twk:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="To Coldridge Prison"
+m_InteractText="`GBA_Use` Open"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[PrsSwr_door_ms DisTweaks_Door]
+m_DoorOpenCCW.m_InteractTextOverride=""
+m_DoorOpenCW.m_InteractTextOverride=""
+m_DoorCloseCCW.m_InteractTextOverride="`GBA_Use` Close"
+m_DoorCloseCW.m_InteractTextOverride="`GBA_Use` Close"
+m_DoorSlamOpenCCW.m_InteractTextOverride=""
+m_DoorSlamOpenCW.m_InteractTextOverride=""
+m_UnlockInteractText="`GBA_Use` Unlock"
+m_LockedMessage="Cannot be opened at this time"
+m_UnauthorizedMessage=""
+m_FocusMessage=""
+m_FocusLockedMessage="Locked"
+
+[PrsSwr_door_ms:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Unbreakable Door"
+m_InteractText="`GBA_Use` Open"
+m_AltInteractText="Hold `GBA_Use` Keyhole"
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Wheel_RatPuzzleRoom_Twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Crank Wheel"
+m_InteractText="Hold `GBA_Use` Turn"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[wood_plank_02_prsnsewer_twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Wooden planks"
+m_InteractText=""
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+

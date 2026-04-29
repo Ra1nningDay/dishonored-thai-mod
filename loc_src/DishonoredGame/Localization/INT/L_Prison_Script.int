@@ -1,0 +1,238 @@
+[TheWorld:PersistentLevel.DisDoor_0 DisDoor]
+m_DoorName=""
+m_MatchingKey=""
+m_MatchingKeys[0]="Corvo's Cell Key"
+
+[TheWorld:PersistentLevel.DisDoor_1 DisDoor]
+m_DoorName=""
+m_MatchingKey=""
+
+[TheWorld:PersistentLevel.DisDoor_17 DisDoor]
+m_DoorName=""
+m_MatchingKey=""
+m_MatchingKeys[0]="Yard Walkway Key"
+
+[TheWorld:PersistentLevel.DisDoor_28 DisDoor]
+m_DoorName=""
+m_MatchingKey=""
+m_MatchingKeys[0]="Cell Hallway Key"
+m_MatchingKeys[1]="Yard Key"
+
+[TheWorld:PersistentLevel.DisDoor_4 DisDoor]
+m_DoorName=""
+m_MatchingKey=""
+m_MatchingKeys[0]="Yard Key"
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_0 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Press `GBA_Use` on bodies to pick up the key"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_1 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Press `GBA_Journal` to view the Combat Tutorial"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_10 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Explosion in 1s"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_11 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Explosion in 2s"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_12 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Explosion in 3s"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_13 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Explosion in 4s"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_14 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Explosion in 5s"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_15 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Explosion in 10s"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_16 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Explosion in 9s"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_17 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Explosion in 8s"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_18 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Explosion in 7s"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_19 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Explosion in 6s"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_2 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Press `GBA_Journal` to view the Take Down Tutorial"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_20 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Press `GBA_Sneak` to sneak<BR/>Press `GBA_Journal` to view the Stealth Tutorial"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_21 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Press `GBA_Use` while sneaking to pickpocket"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_22 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Eating and drinking restores some Health"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_23 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Press `GBA_LeanLeft` or `GBA_LeanRight` to lean around corners"
+m_TutorialMessage_Gamepad="Hold `GBA_Lean_Gamepad` and use the left stick to lean around corners"
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_24 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Approach the ledge and hold `GBA_Jump` to climb"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_25 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Press `GBA_Journal` to view the Awareness Tutorial"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_26 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Press `GBA_Sneak` to sneak"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_28 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="A well-timed block allows you to counter attack"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_3 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Hold `GBA_Sprint` to sprint"
+m_TutorialMessage_Gamepad="Click `GBA_Sprint` to sprint"
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_30 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Press `GBA_Primary` to use your sword"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_31 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Press `GBA_Block` to block"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_32 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Press `GBA_Secondary` to use your pistol"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_4 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Press `GBA_Wheel` to open the wheel and use the elixir"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_5 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Use your mouse to look around"
+m_TutorialMessage_Gamepad="Use `KEY_RightStick` to look around"
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_6 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Press `GBA_Journal` to view the Lean Tutorial"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_7 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Hold `GBA_Block` to block enemy sword attacks"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_SetTutorialMessage_9 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Press `GBA_Journal` to view the Journal Tutorial"
+m_TutorialMessage_Gamepad=""
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_ShowLocationDiscovery_1 DisSeqAct_ShowLocationDiscovery]
+m_LocationName="Control Room Section"
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_ShowLocationDiscovery_2 DisSeqAct_ShowLocationDiscovery]
+m_LocationName="Yard Walkway"
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_ShowLocationDiscovery_3 DisSeqAct_ShowLocationDiscovery]
+m_LocationName="Interrogation Room"
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_ShowLocationDiscovery_4 DisSeqAct_ShowLocationDiscovery]
+m_LocationName="Prison Yard"
+
+[TheWorld:PersistentLevel.Main_Sequence.=HUD-Notes-Tutorials=.DisSeqAct_ShowLocationDiscovery_5 DisSeqAct_ShowLocationDiscovery]
+m_LocationName="Coldridge Prison"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_0 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Choke Me!"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_1 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Message"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_10 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Yard Walkway Key"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_11 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Yard Walkway Exit"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_12 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Yard Walkway Key"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_13 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Interrogation Room"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_14 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Jump"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_15 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Climb Here"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_16 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Outer Door"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_17 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Footbridge Access"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_18 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Climb Here"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_2 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Door"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_22 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Main Entry"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_24 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Sewer Entrance"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_26 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Sewers"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_27 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Weapon"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_3 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Weapons"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_4 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Control Room Hallway"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_5 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Exit Hallway"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_6 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Door Control"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_7 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Clockwork Explosive"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_8 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Yard Walkway Entrance"
+
+[TheWorld:PersistentLevel.Main_Sequence.=Objectives=.DisSeqAct_UpdateTaskTarget_9 DisSeqAct_UpdateTaskTarget]
+m_TargetName="Yard Walkway Key"
+
+[TheWorld:PersistentLevel.Main_Sequence.DisSeqAct_DialogScriptedChoice_2 DisSeqAct_DialogScriptedChoice]
+m_Title=""
+m_Choices[0]=(m_ChoiceText="Go to Sewers")
+m_Choices[1]=(m_ChoiceText="Stay at Coldridge Prison")
+
+[TheWorld:PersistentLevel.Main_Sequence.DisSeqAct_SetTutorialMessage_9 DisSeqAct_SetTutorialMessage]
+m_TutorialMessage="Six Months Later"
+m_TutorialMessage_Gamepad=""
+

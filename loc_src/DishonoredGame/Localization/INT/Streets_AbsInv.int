@@ -1,0 +1,50 @@
+[abstract_items.AbsInv_ArtDealer_Painting01 DisAbstractItem]
+m_ItemName=""Morley Withdraws""
+m_PluralItemName=""
+m_Description=""Morley Withdraws" \n\nGrimaldi Churchblod\nOil on canvas"
+
+[abstract_items.AbsInv_ArtDealer_Painting02 DisAbstractItem]
+m_ItemName=""Abandoned Child" "
+m_PluralItemName=""
+m_Description=""Abandoned Child" \n\nBonnie Rosebud\nOil on canvas"
+
+[abstract_items.AbsInv_ArtDealer_Painting03 DisAbstractItem]
+m_ItemName=""Light Along the Inverse Curve""
+m_PluralItemName=""
+m_Description=""Light Along the Inverse Curve" \n\nAnton Sokolov (self portrait)\nMedium unknown"
+
+[abstract_items.AbsInv_ArtDealer_Painting04 DisAbstractItem]
+m_ItemName=""The Sisters' Vision""
+m_PluralItemName=""
+m_Description=""The Sisters' Vision"\n\nBettina Witherbottom\nChalk and glass fragments"
+
+[abstract_items.AbsInv_ArtDealer_Painting05 DisAbstractItem]
+m_ItemName=""Pandyssian Cliffs""
+m_PluralItemName=""
+m_Description=""Pandyssian Cliffs"\n\nJonathon Hedgerow\nOil on canvas"
+
+[abstract_items.AbsInv_ArtDealer_Painting06 DisAbstractItem]
+m_ItemName="Tyvian Burial Urn"
+m_PluralItemName=""
+m_Description="Tyvian Burial Urn\n\nUnknown material"
+
+[abstract_items.AbsInv_ArtDealer_Painting07 DisAbstractItem]
+m_ItemName=""The Number of Bliss""
+m_PluralItemName=""
+m_Description=""The Number of Bliss"\n\nPrasha\nOil on blood ox hide"
+
+[AG_Brothel_SlackJaw_AbsItm DisAbstractItem]
+m_ItemName="Crowley's Last Message"
+m_PluralItemName=""
+m_Description="Take this audiograph back to Slackjaw"
+
+[StreetsNotes.NewWallOfLightReminder DisAbstractItem]
+m_ItemName="Note to Sergeant Heyburn"
+m_PluralItemName=""
+m_Description="Sergeant Heyburn,\n\nAll the Wall of Light components have been delivered to your station, and I expect it to be functional before midnight. You've also been provided with several spare whale oil tanks, should the need arise. \n\nLast, it's come to my attention that various watchmen continue the adolescent practice known as "Rat Burning". Remember--whale oil is not cheap. Please keep your men under control. \n\n--Captain Curnow"
+
+[StreetsNotes.RatViscera_AbsItm DisAbstractItem]
+m_ItemName="Plague Rat Viscera"
+m_PluralItemName=""
+m_Description="A sample of plague-infected rat viscera."
+

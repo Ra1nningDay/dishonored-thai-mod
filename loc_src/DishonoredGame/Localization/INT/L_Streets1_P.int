@@ -1,0 +1,5 @@
+[TheWorld:PersistentLevel.Main_Sequence.DisSeqAct_DialogScriptedChoice_0 DisSeqAct_DialogScriptedChoice]
+m_Title=""
+m_Choices[0]=(m_ChoiceText="Go to Holger Square")
+m_Choices[1]=(m_ChoiceText="Stay Here")
+

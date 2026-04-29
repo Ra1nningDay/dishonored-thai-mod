@@ -1,0 +1,420 @@
+[Twk_Upgrade_AmmoPouch2 DisTweaks_Upgrade]
+m_Name="Bullet Capacity Upgrade 1"
+m_Description="Increases bullet storage capacity by 10. (Total 20)"
+
+[Twk_Upgrade_AmmoPouch2:DisTweaks_InteractableInterface_21 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_AmmoPouch4 DisTweaks_Upgrade]
+m_Name="Bullet Capacity Upgrade 2"
+m_Description="Increases bullet storage capacity by 10. (Total 30)"
+
+[Twk_Upgrade_AmmoPouch4:DisTweaks_InteractableInterface_22 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_Armor DisTweaks_Upgrade]
+m_Name="Improved Armor"
+m_Description="Reduces damage."
+
+[Twk_Upgrade_Armor:DisTweaks_InteractableInterface_23 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_Base DisTweaks_Upgrade]
+m_Name=""
+m_Description=""
+
+[Twk_Upgrade_Base:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_BoneCharms DisTweaks_Upgrade]
+m_Name="Bone Charm Capacity Upgrade 1"
+m_Description="Enables one additional bone charm to be active. (Total 4)"
+
+[Twk_Upgrade_BoneCharms2 DisTweaks_Upgrade]
+m_Name="Bone Charm Capacity Upgrade 2"
+m_Description="Enables two additional bone charms to be active. (Total 6)"
+
+[Twk_Upgrade_BoneCharms2:DisTweaks_InteractableInterface_8 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_BoneCharms:DisTweaks_InteractableInterface_8 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_Crossbow_Accuracy DisTweaks_Upgrade]
+m_Name="Crossbow Accuracy Upgrade"
+m_Description="Enhances and stabilizes crossbow aim."
+
+[Twk_Upgrade_Crossbow_Accuracy:DisTweaks_InteractableInterface_24 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_Crossbow_Range DisTweaks_Upgrade]
+m_Name="Crossbow Range Upgrade"
+m_Description="Crossbow bolts travel faster, further."
+
+[Twk_Upgrade_Crossbow_Range:DisTweaks_InteractableInterface_0 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_Crossbow_ReloadSpeed DisTweaks_Upgrade]
+m_Name="Crossbow Reload Speed Upgrade"
+m_Description="Faster reload. Enables auto-reload."
+
+[Twk_Upgrade_Crossbow_ReloadSpeed:DisTweaks_InteractableInterface_1 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_GrenadeBelt DisTweaks_Upgrade]
+m_Name="Grenade Capacity Upgrade"
+m_Description="Increases grenade storage capacity by 4. (Total 9) "
+
+[Twk_Upgrade_GrenadeBelt:DisTweaks_InteractableInterface_2 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_Gun_Explosive DisTweaks_Upgrade]
+m_Name="Pistol Explosive Shot Upgrade"
+m_Description="Unlocks explosive bullets usage for your pistol."
+
+[Twk_Upgrade_Gun_Explosive:DisTweaks_InteractableInterface_3 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_InstantSleepArrow DisTweaks_Upgrade]
+m_Name="Combat Sleep Darts"
+m_Description="Sleep darts sedative effect is immediate even in combat."
+
+[Twk_Upgrade_InstantSleepArrow:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name=""
+m_InteractText=""
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_Mask DisTweaks_Upgrade]
+m_Name="Corvo's Mask"
+m_Description="Conceals your identity."
+
+[Twk_Upgrade_Mask:DisTweaks_InteractableInterface_23 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_Pistol DisTweaks_Upgrade]
+m_Name="Corvo's Pistol"
+m_Description="Master-crafted with customization in mind, this is the best firearm in the Isles. Allows pistol upgrades and adds a short range spread damage."
+
+[Twk_Upgrade_Pistol:DisTweaks_InteractableInterface_4 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_Pistol_Accuracy1 DisTweaks_Upgrade]
+m_Name="Pistol Accuracy 1 Upgrade"
+m_Description="Lowers dispersion and stabilizes pistol aim."
+
+[Twk_Upgrade_Pistol_Accuracy1:DisTweaks_InteractableInterface_5 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_Pistol_Accuracy2 DisTweaks_Upgrade]
+m_Name="Pistol Accuracy 2 Upgrade"
+m_Description="Further lowers dispersion and stabilizes pistol aim."
+
+[Twk_Upgrade_Pistol_Accuracy2:DisTweaks_InteractableInterface_6 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_PistolMagazine1 DisTweaks_Upgrade]
+m_Name="Pistol Magazine 1 Upgrade"
+m_Description="Adds 1 bullet to the magazine. (Total 2). "
+
+[Twk_Upgrade_PistolMagazine1:DisTweaks_InteractableInterface_7 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_PistolMagazine2 DisTweaks_Upgrade]
+m_Name="Pistol Magazine 2 Upgrade"
+m_Description="Adds another bullet to the magazine. (Total 3)"
+
+[Twk_Upgrade_PistolMagazine2:DisTweaks_InteractableInterface_8 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_PistolMagazine3 DisTweaks_Upgrade]
+m_Name="Pistol Magazine 3 Upgrade"
+m_Description="Adds another bullet to the magazine. (Total 4)"
+
+[Twk_Upgrade_PistolMagazine3:DisTweaks_InteractableInterface_9 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_PistolReloadSpeed1 DisTweaks_Upgrade]
+m_Name="Pistol Reload 1 Upgrade"
+m_Description="Faster reload."
+
+[Twk_Upgrade_PistolReloadSpeed1:DisTweaks_InteractableInterface_10 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_PistolReloadSpeed2 DisTweaks_Upgrade]
+m_Name="Pistol Reload 2 Upgrade"
+m_Description="Faster reload. Enables auto-reload."
+
+[Twk_Upgrade_PistolReloadSpeed2:DisTweaks_InteractableInterface_10 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_QuiverCapacity2 DisTweaks_Upgrade]
+m_Name="Bolt Capacity Upgrade 1"
+m_Description="Increases standard bolts capacity by 10. (Total 20)"
+
+[Twk_Upgrade_QuiverCapacity2:DisTweaks_InteractableInterface_11 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_QuiverCapacity4 DisTweaks_Upgrade]
+m_Name="Bolt Capacity Upgrade 2"
+m_Description="Increases standard bolts capacity by 10. (Total 30)"
+
+[Twk_Upgrade_QuiverCapacity4:DisTweaks_InteractableInterface_12 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_SilentRunning DisTweaks_Upgrade]
+m_Name="Boot Stealth Upgrade 1"
+m_Description="Reduced footstep sounds."
+
+[Twk_Upgrade_SilentRunning:DisTweaks_InteractableInterface_13 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_SilentSprinting DisTweaks_Upgrade]
+m_Name="Boot Stealth Upgrade 2"
+m_Description="Further reduced footstep sounds. "
+
+[Twk_Upgrade_SilentSprinting:DisTweaks_InteractableInterface_19 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_SpringRazor DisTweaks_Upgrade]
+m_Name="Springrazor Radius Upgrade"
+m_Description="Increased radius for springrazor traps."
+
+[Twk_Upgrade_SpringRazor:DisTweaks_InteractableInterface_14 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_SpringRazorPouch DisTweaks_Upgrade]
+m_Name="Springrazor Capacity Upgrade"
+m_Description="Increases springrazor storage capacity by 4. (Total 9)"
+
+[Twk_Upgrade_SpringRazorPouch:DisTweaks_InteractableInterface_15 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_Spyglass1 DisTweaks_Upgrade]
+m_Name="Mask Optics Upgrade 1"
+m_Description="Allows you to magnify your view. Press `GBA_Zoom` to zoom."
+
+[Twk_Upgrade_Spyglass1:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_Spyglass2 DisTweaks_Upgrade]
+m_Name="Mask Optics Upgrade 2"
+m_Description="Gives another level of magnification. Press `GBA_Use` when zoomed."
+
+[Twk_Upgrade_Spyglass2:DisTweaks_InteractableInterface_17 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_StatueFish DisTweaks_Upgrade]
+m_Name="Mystical Fish Artifact"
+m_Description="Enables one additional bone charm to be active."
+
+[Twk_Upgrade_StatueFish:DisTweaks_InteractableInterface_8 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_StatueRat DisTweaks_Upgrade]
+m_Name="Mystical Rat Artifact"
+m_Description="Enables one additional bone charm to be active."
+
+[Twk_Upgrade_StatueRat:DisTweaks_InteractableInterface_8 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_StatueWhale DisTweaks_Upgrade]
+m_Name="Mystical Whale Artifact"
+m_Description="Enables one additional bone charm to be active."
+
+[Twk_Upgrade_StatueWhale:DisTweaks_InteractableInterface_8 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_StatueWolfhound DisTweaks_Upgrade]
+m_Name="Mystical Wolfhound Artifact"
+m_Description="Enables one additional bone charm to be active."
+
+[Twk_Upgrade_StatueWolfhound:DisTweaks_InteractableInterface_8 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_StickyGrenade DisTweaks_Upgrade]
+m_Name="Sticky Grenade Upgrade"
+m_Description="Unlock grenades that stick to targets."
+
+[Twk_Upgrade_StickyGrenade:DisTweaks_InteractableInterface_18 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Twk_Upgrade_Sword DisTweaks_Upgrade]
+m_Name="Sword Crossing Upgrade"
+m_Description="Makes the sword more effective when locking blades and pushing against an enemy."
+
+[Twk_Upgrade_Sword:DisTweaks_InteractableInterface_20 DisTweaks_InteractableInterface]
+m_Name="`u"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+

@@ -1,0 +1,35 @@
+[BoyleHeirloom1_AbsItm DisAbstractItem]
+m_ItemName="Boyle Heirloom 1"
+m_PluralItemName=""
+m_Description="Boyle Heirloom 1"
+
+[BoyleHeirloom2_AbsItm DisAbstractItem]
+m_ItemName="Boyle Heirloom 2"
+m_PluralItemName=""
+m_Description="Boyle Heirloom 2"
+
+[BoyleHeirloom3_AbsItm DisAbstractItem]
+m_ItemName="Boyle Heirloom 3"
+m_PluralItemName=""
+m_Description="Boyle Heirloom 3"
+
+[BoyleHeirloom4_AbsItm DisAbstractItem]
+m_ItemName="Boyle Heirloom 4"
+m_PluralItemName=""
+m_Description="Boyle Heirloom 4"
+
+[BoyleHeirloom5_AbsItm DisAbstractItem]
+m_ItemName="Boyle Heirloom 4"
+m_PluralItemName=""
+m_Description="Boyle Heirloom 4"
+
+[boyleinvitation_AbsItm DisAbstractItem]
+m_ItemName="Boyle party invitation"
+m_PluralItemName=""
+m_Description="Boyle party invitation"
+
+[boylepartydrink_AbsItm DisAbstractItem]
+m_ItemName="A drink for Miss White"
+m_PluralItemName=""
+m_Description="A drink for Miss White"
+

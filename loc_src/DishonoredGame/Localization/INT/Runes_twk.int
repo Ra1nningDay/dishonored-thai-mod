@@ -1,0 +1,17 @@
+[AbstractItems.Rune_AbsItm DisAbstractItem]
+m_ItemName="Rune"
+m_PluralItemName="Runes"
+m_Description="Carved from the bones of great whales, these artifacts can be used to acquire or upgrade supernatural powers by those who bear the Mark of the Outsider."
+
+[Pickups.Rune_twk DisTweaks_AbstractItemPickup]
+m_SingleItemPickupMessage=""
+
+[Pickups.Rune_twk:DisTweaks_Interactable_PickupBase_4 DisTweaks_Interactable_PickupBase]
+m_NotUsableWhilePossessingInteractText="(cannot pick up Runes during Possession)"
+m_Name="`i"
+m_InteractText="`GBA_Use` Pick up"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+

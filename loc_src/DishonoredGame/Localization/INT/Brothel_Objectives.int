@@ -1,0 +1,98 @@
+[Emily DishonoredObjective]
+m_Description="Emily's Whereabouts"
+
+[Emily:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Search The Madam's Office to find Emily's location"
+m_Status=""
+
+[Emily:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Meet Emily near the Golden Cat VIP door"
+m_Status=""
+
+[Emily:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Find the Golden Cat Master Key"
+m_Status=""
+
+[Emily:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Unlock the Golden Cat VIP door"
+m_Status=""
+
+[Emily:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Find Emily in the dormitory"
+m_Status=""
+
+[Emily:DishonoredTask_Custom_5 DishonoredTask_Custom]
+m_Description="Talk to admiral Havelock about your next mission"
+m_Status=""
+
+[Emily:DishonoredTask_Custom_6 DishonoredTask_Custom]
+m_Description="Go to the Golden Cat"
+m_Status=""
+
+[Emily:DishonoredTask_Custom_8 DishonoredTask_Custom]
+m_Description="Talk to Lord Pendleton"
+m_Status=""
+
+[Members_of_Parliament DishonoredObjective]
+m_Description="Eliminate the Pendletons"
+
+[Members_of_Parliament:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="(Optional) Go to the Golden Cat via The Captain's Chair Hotel"
+m_Status=""
+
+[Members_of_Parliament:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Eliminate Lord Morgan Pendleton in the Golden Cat"
+m_Status=""
+
+[Members_of_Parliament:DishonoredTask_Custom_14 DishonoredTask_Custom]
+m_Description="Return to Samuel the Boatman to travel to the Hound Pits Pub"
+m_Status=""
+
+[Members_of_Parliament:DishonoredTask_Custom_15 DishonoredTask_Custom]
+m_Description="Eliminate the Pendleton twins in the Golden Cat"
+m_Status=""
+
+[Members_of_Parliament:DishonoredTask_Custom_16 DishonoredTask_Custom]
+m_Description="Eliminate Lord Custis Pendleton in the Golden Cat"
+m_Status=""
+
+[Members_of_Parliament:DishonoredTask_Custom_17 DishonoredTask_Custom]
+m_Description="Eliminate Lord Morgan Pendleton in steam room, downstairs"
+m_Status=""
+
+[Members_of_Parliament:DishonoredTask_Custom_18 DishonoredTask_Custom]
+m_Description="Eliminate Lord Morgan Pendleton in Ivory room, second floor"
+m_Status=""
+
+[Members_of_Parliament:DishonoredTask_Custom_19 DishonoredTask_Custom]
+m_Description="Eliminate Lord Custis Pendleton in smoking room, upstairs"
+m_Status=""
+
+[Members_of_Parliament:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="(Nonlethal) Locate the Art Dealer in the Golden Cat."
+m_Status=""
+
+[Members_of_Parliament:DishonoredTask_Custom_20 DishonoredTask_Custom]
+m_Description="Eliminate Lord Custis Pendleton in Gold room, third floor"
+m_Status=""
+
+[Members_of_Parliament:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="(Nonlethal) Persuade the Art Dealer to reveal his safe combination"
+m_Status=""
+
+[Members_of_Parliament:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Talk to Lord Pendleton"
+m_Status=""
+
+[Members_of_Parliament:DishonoredTask_Custom_5 DishonoredTask_Custom]
+m_Description="(Nonlethal) Return to Slackjaw with the safe combination"
+m_Status=""
+
+[Members_of_Parliament:DishonoredTask_Custom_8 DishonoredTask_Custom]
+m_Description="Meet Samuel the Boatman on the docks and travel to the Distillery District"
+m_Status=""
+
+[Members_of_Parliament:DishonoredTask_Custom_9 DishonoredTask_Custom]
+m_Description="Talk to Admiral Havelock about your next mission"
+m_Status=""
+

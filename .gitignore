@@ -1,0 +1,33 @@
+# API keys
+.env
+
+# Python/runtime noise
+.claude/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Translation runtime state and logs
+_translation_state.json
+_upk_translation_state.json
+translate.log
+translate_*.log
+*.out
+*.err
+
+# Batch API work queues
+batch_jobs/
+upk_batch_jobs/
+
+# Local game backups and scratch work
+backup_*/
+upk_work/
+upk_release/
+font_work/extracted/
+font_work/extracted_dlc/
+font_work/edited/
+*.bak
+*.tmp
+*.orig

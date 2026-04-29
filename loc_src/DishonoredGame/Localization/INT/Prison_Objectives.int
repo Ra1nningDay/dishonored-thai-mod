@@ -1,0 +1,107 @@
+[Obj_SewerEscape DishonoredObjective]
+m_Description="Make Contact"
+
+[Obj_SewerEscape:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Escape the sewers to meet a new ally"
+m_Status=""
+
+[Obj_SewerEscape:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Find the supplies hidden in the sewers"
+m_Status=""
+
+[Obj_SewerEscape:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Talk to Samuel the Boatman"
+m_Status=""
+
+[Prison_Escape DishonoredObjective]
+m_Description="Escape Coldridge Prison"
+
+[Prison_Escape:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Reach the sewer tunnels"
+m_Status=""
+
+[Prison_Escape:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Find the supply chest in the sewers"
+m_Status=""
+
+[Prison_Escape:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Escape the sewers to meet a new ally"
+m_Status=""
+
+[Prison_Escape:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Escape into the sewers"
+m_Status=""
+
+[Prison_Escape:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Talk to Samuel the Boatman"
+m_Status=""
+
+[Prison_Escape:DishonoredTask_Custom_7 DishonoredTask_Custom]
+m_Description="Escape through the outer door"
+m_Status=""
+
+[Prison_Escape:DishonoredTask_Custom_8 DishonoredTask_Custom]
+m_Description="Jump from the bridge"
+m_Status=""
+
+[Prison_FindBomb DishonoredObjective]
+m_Description="Find the Explosive"
+
+[Prison_FindBomb:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Enter the Interrogation Room"
+m_Status=""
+
+[Prison_FindBomb:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Open your cell"
+m_Status=""
+
+[Prison_FindBomb:DishonoredTask_Custom_10 DishonoredTask_Custom]
+m_Description="Proceed across the walkway to the Interrogation Room"
+m_Status=""
+
+[Prison_FindBomb:DishonoredTask_Custom_11 DishonoredTask_Custom]
+m_Description="Pick up the explosive"
+m_Status=""
+
+[Prison_FindBomb:DishonoredTask_Custom_12 DishonoredTask_Custom]
+m_Description="Fight or sneak your way to the footbridge"
+m_Status=""
+
+[Prison_FindBomb:DishonoredTask_Custom_13 DishonoredTask_Custom]
+m_Description="(Optional) Choke the guard unconscious"
+m_Status=""
+
+[Prison_FindBomb:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Take a weapon"
+m_Status=""
+
+[Prison_FindBomb:DishonoredTask_Custom_9 DishonoredTask_Custom]
+m_Description="Get the key from the guard's belt"
+m_Status=""
+
+[Prison_FindNote DishonoredObjective]
+m_Description="Letter from A Friend"
+
+[Prison_FindNote:DishonoredTask_Custom_12 DishonoredTask_Custom]
+m_Description="Eat your last meal"
+m_Status=""
+
+[Prison_FindNote:DishonoredTask_Custom_13 DishonoredTask_Custom]
+m_Description="Read the message"
+m_Status=""
+
+[Prison_PlantBomb DishonoredObjective]
+m_Description="Plant the Explosive"
+
+[Prison_PlantBomb:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Enter the hallway leading to the outer door"
+m_Status=""
+
+[Prison_PlantBomb:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Plant the explosive"
+m_Status=""
+
+[Prison_PlantBomb:DishonoredTask_Custom_16 DishonoredTask_Custom]
+m_Description="Cross the yard"
+m_Status=""
+

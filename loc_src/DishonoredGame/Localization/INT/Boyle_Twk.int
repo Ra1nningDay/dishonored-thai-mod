@@ -1,0 +1,89 @@
+[Door_Transitions.LTD_Balcony_to_Bedroom:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="Door"
+m_InteractText="Press `k to go to Mansion Second Floor (Forbidden!)"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Door_Transitions.LTD_Ballroom_to_Garden:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="Door"
+m_InteractText="Press `k to go to Boyle Gardens"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Door_Transitions.LTD_Bedroom_to_Balcony:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="Door"
+m_InteractText="Press `k to go to Garden Balcony"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Door_Transitions.LTD_Cellar_to_Sewer:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="Unbreakable Door"
+m_InteractText="`k to go to the Sewers"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Door_Transitions.LTD_Courtyard_to_Foyer:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="Door"
+m_InteractText="Press `k to go to Boyle Mansion Foyer"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Door_Transitions.LTD_Foyer_to_Courtyard:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="Door"
+m_InteractText="Press `k to go to Boyle Courtyard"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Door_Transitions.LTD_Garden_to_Ballroom:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="Door"
+m_InteractText="Press `k to go to Boyle Mansion Ballroom"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Door_Transitions.LTD_Sewer_to_Cellar:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name="Unbreakable Door"
+m_InteractText="`k to go to Boyle Mansion Cellars"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Special.vault_switch_twk:DisTweaks_InteractableInterface_0 DisTweaks_InteractableInterface]
+m_Name="Door Failsafe Switch"
+m_InteractText=" `GBA_Use` use"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[static_watch_tower_twk:DisTweaks_InteractableInterface_16 DisTweaks_InteractableInterface]
+m_Name=""
+m_InteractText=""
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+m_UnlockInteractText="`GBA_Use` Unlock"
+
+[wheel_for_teleport_twk:pInteractableTweaks DisTweaks_InteractableInterface]
+m_Name="Crank Wheel"
+m_InteractText="Hold `GBA_Use` Turn"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+

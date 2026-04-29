@@ -1,0 +1,16 @@
+[Climbable_chain_breakable_Twk:DisTweaks_InteractableInterface_2 DisTweaks_InteractableInterface]
+m_Name="Chain"
+m_InteractText="`GBA_Use` Grab"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+
+[Fountain_pen_twk:DisTweaks_InteractableInterface_11 DisTweaks_InteractableInterface]
+m_Name="Fountain pen"
+m_InteractText=" `GBA_Use` sign the guest book"
+m_AltInteractText=""
+m_UseMessage=""
+m_AltUseMessage=""
+m_CannotUseMessage=""
+

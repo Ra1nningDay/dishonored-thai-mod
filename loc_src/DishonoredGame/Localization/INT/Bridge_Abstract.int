@@ -1,0 +1,35 @@
+[BridgeChapterNotes.ChapterNote_Scavenger DisAbstractItem]
+m_ItemName="Scavenger context"
+m_PluralItemName=""
+m_Description="A man imprisoned by the City Watch claims to be a scavenger who has a hidden cache of valuable river krust pearls."
+
+[BridgeChapterNotes.ChapterNote_SecretStash DisAbstractItem]
+m_ItemName="Secret Room Tip"
+m_PluralItemName=""
+m_Description="There's a hidden room in an apartment on the North End section of the Bridge. Turning on the faucet three times will open the secret door. The faucet is on the ground floor, in an apartment just after you enter the North End."
+
+[BridgeNotes.Bridge_MusicalOverseer01 DisAbstractItem]
+m_ItemName="Overseer's Music Note"
+m_PluralItemName=""
+m_Description="Yesterday an Overseer passed in the street near me, playing the strange music from the Abbey. Beneath his mask, I could not see his face as he turned the crank on his music box, but I could hear his voice muttering verses from the sacred texts.\n\nFear overcame me, because it is forbidden to carry bone charms and similar such items for luck. The Overseers are completely unforgiving in this matter. Gripping mine in my pocket, feeling its warmth, I walked with my head down.\n\nHe was heading toward the Royal Physician's home, that shaggy Sokolov, and something odd occured. I could swear the charm in my hand reacted to the Overseer's music, growing cold. Some inner vibration seemed to go still.\n\nI found a book that is perhaps related to this and will study it so that I might understand."
+
+[BridgeNotes.Bridge_SecretStash DisAbstractItem]
+m_ItemName="Secret Stash Tip"
+m_PluralItemName=""
+m_Description="Higgins, I recently got a tip about a stash, hidden at the North End of Kaldwin's Bridge. Another crazy bastard keeping all his shiny stuff in a secret room. \nI was told you need to turn on the faucet in an old sink three times to open up some kind of secret door.\nNo information on the value of what's in this room, I only heard about a street speaker hanging over the road, just outside the door. Sorry about that, mate.\nDon't forget my share if you find it."
+
+[BridgeNotes.Bridge_SokolovGreenhouseNote DisAbstractItem]
+m_ItemName="Sokolov's note to Howlcreek"
+m_PluralItemName=""
+m_Description="Captain Howlcreek,\nWhen you and your men arrive tomorrow, I'll be working in my greenhouse on the roof. I know the Lord Regent wants you to follow me at every moment, but please avoid disturbing me. The experiments I am conducting are quite sensitive and I must finish with haste.\n\n--Sokolov"
+
+[BridgeNotes.Bridge_SokolovStatue1 DisAbstractItem]
+m_ItemName="Ideas for the Timsh Statue"
+m_PluralItemName=""
+m_Description="So Barrister Arnold Timsh feels compelled to commission a statue in his own likeness. Highly convinced of his own importance, it seems. Will I ever know the limits of man's vanity? Perhaps I will render the good barrister lost in thought as he regards himself in a looking glass. In any case, his coin will further my research."
+
+[BridgeNotes.Bridge_SokolovStatue2 DisAbstractItem]
+m_ItemName="The Brigmore Witches"
+m_PluralItemName=""
+m_Description="As a reminder to myself, four of these blocks of fine Tyvian marble are destined to decorate the Golden Cat. Madam Prudence has requested that I carve the stone into four of the women living together in the ruins of the old Brigmore Manor, at the edge of the city. Once they are completed and installed, I will have to visit the bathhouse in order to admire my work."
+

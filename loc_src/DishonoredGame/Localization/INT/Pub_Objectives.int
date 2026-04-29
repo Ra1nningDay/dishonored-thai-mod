@@ -1,0 +1,321 @@
+[BackFromBridge_Conspirators DishonoredObjective]
+m_Description="Debrief"
+
+[BackFromBridge_Conspirators:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Talk to the Loyalists"
+m_Status=""
+
+[BackFromOvrsr_Report DishonoredObjective]
+m_Description="Meet with the Loyalists"
+
+[BackFromOvrsr_Report:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Speak to Havelock and Pendleton"
+m_Status=""
+
+[BackFromOvrsr_Report:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Retire to your bedroom"
+m_Status=""
+
+[BackFromOvrsr_Report:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Find Lady Emily (OBSOLETE?)"
+m_Status=""
+
+[Face_in_a_Crowd DishonoredObjective]
+m_Description="A Face in the Crowd"
+
+[Face_in_a_Crowd:DishonoredTask_Custom_10 DishonoredTask_Custom]
+m_Description="Board Samuel's boat for the Boyle Party"
+m_Status=""
+
+[Face_in_a_Crowd:DishonoredTask_Custom_7 DishonoredTask_Custom]
+m_Description="Notify Samuel that you need his services"
+m_Status=""
+
+[Family_Affair DishonoredObjective]
+m_Description="A Family Affair"
+
+[Family_Affair:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Meet Lord Pendleton at the dock"
+m_Status=""
+
+[Family_Affair:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Tell Samuel you're ready to leave"
+m_Status=""
+
+[Family_Affair:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Board Samuel's boat at the dock"
+m_Status=""
+
+[Initiation DishonoredObjective]
+m_Description="A New Day"
+
+[Initiation:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Collect your equipment from Piero  (OBSOLETE?)"
+m_Status=""
+
+[Initiation:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Speak to Admiral Havelock in the bar"
+m_Status=""
+
+[Initiation:DishonoredTask_Custom_11 DishonoredTask_Custom]
+m_Description="Collect your equipment from Piero  (OBSOLETE?)"
+m_Status=""
+
+[Initiation:DishonoredTask_Custom_12 DishonoredTask_Custom]
+m_Description="Travel with Samuel to your first mission"
+m_Status=""
+
+[Interrogation DishonoredObjective]
+m_Description="Interrogation"
+
+[Interrogation:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="(Optional) Talk to Piero and buy a bribe"
+m_Status=""
+
+[Interrogation:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Get some rest while Sokolov is unconscious"
+m_Status=""
+
+[Interrogation:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Interrogate Sokolov"
+m_Status=""
+
+[Meet_Lady_Emily DishonoredObjective]
+m_Description="Meet with the Loyalists"
+
+[Meet_Lady_Emily:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Speak to Admiral Havelock and Lord Pendleton"
+m_Status=""
+
+[Meet_Lady_Emily:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Retire to your bedroom"
+m_Status=""
+
+[MeetTheConspirators DishonoredObjective]
+m_Description="Meet the Loyalists"
+
+[MeetTheConspirators:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Get some rest  (OBSOLETE?)"
+m_Status=""
+
+[MeetTheConspirators:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Speak to Piero about crafting items for you  (OBSOLETE?)"
+m_Status=""
+
+[MeetTheConspirators:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Place the whale oil tank in the receptacle"
+m_Status=""
+
+[MeetTheConspirators:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="(Optional) Follow Wallace to your quarters (OBSOLETE?)"
+m_Status=""
+
+[MeetTheConspirators:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Place the empty tank on the refiller and use the lever to fill it"
+m_Status=""
+
+[MeetTheConspirators:DishonoredTask_Custom_5 DishonoredTask_Custom]
+m_Description="Meet with the Loyalists in the bar"
+m_Status=""
+
+[MeetTheConspirators:DishonoredTask_Custom_6 DishonoredTask_Custom]
+m_Description="Meet Piero in his workshop near the dock"
+m_Status=""
+
+[MeetTheConspirators:DishonoredTask_Custom_7 DishonoredTask_Custom]
+m_Description="Activate the dispenser to get an empty whale oil tank"
+m_Status=""
+
+[MeetTheConspirators:DishonoredTask_Custom_8 DishonoredTask_Custom]
+m_Description="Go to bed and get some rest"
+m_Status=""
+
+[MeetTheConspirators:DishonoredTask_Custom_9 DishonoredTask_Custom]
+m_Description="Get a fresh whale oil tank from upstairs"
+m_Status=""
+
+[New_Order DishonoredObjective]
+m_Description="Long Live the Empress!"
+
+[New_Order:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Talk to Admiral Havelock and Lord Pendleton"
+m_Status=""
+
+[New_Order:DishonoredTask_Custom_5 DishonoredTask_Custom]
+m_Description="Celebrate with the Loyalists in the bar"
+m_Status=""
+
+[New_Order:DishonoredTask_Custom_6 DishonoredTask_Custom]
+m_Description="Rest before escorting Emily to her coronation in the morning"
+m_Status=""
+
+[Persitent_Pub_Tasks DishonoredObjective]
+m_Description="Initiation (OBSOLETE?)"
+
+[Persitent_Pub_Tasks:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="(Optional) Recover the rune from the derelict barge (OBSOLETE?)"
+m_Status=""
+
+[Pub07_ArcPylon DishonoredObjective]
+m_Description="(Optional) Save Piero and Sokolov"
+
+[Pub07_ArcPylon:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Deliver the Blueprint to Piero"
+m_Status=""
+
+[Pub07_ArcPylon:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Retrieve the blueprint from Havelock's bedroom"
+m_Status=""
+
+[Pub07_ArcPylon:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Bring a whale oil tank to the Arc Pylon on the roof of Piero's Workshop"
+m_Status=""
+
+[Pub07_ArcPylon:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="End the siege on Piero's workshop and ensure the safety of the two natural philosophers within"
+m_Status=""
+
+[Pub07_ArcPylon:DishonoredTask_Custom_5 DishonoredTask_Custom]
+m_Description="Make contact with Piero and Sokolov inside the workshop - Enter the shop through the river-side balcony"
+m_Status=""
+
+[Pub07_ArcPylon:DishonoredTask_Custom_6 DishonoredTask_Custom]
+m_Description="(Optional) Incapacitate every guard on the premises yourself"
+m_Status=""
+
+[Pub07_ArcPylon:DishonoredTask_Custom_7 DishonoredTask_Custom]
+m_Description="(Optional) Tell Piero that all of the guards have been dispatched"
+m_Status=""
+
+[Pub07_Loyalists DishonoredObjective]
+m_Description="Confront the Loyalists"
+
+[Pub07_Loyalists:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Meet Samuel on the beach beyond Emily's tower"
+m_Status=""
+
+[Pub07_Loyalists:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Find Emily or any clue to her whereabouts"
+m_Status=""
+
+[Pub07_Loyalists:DishonoredTask_Custom_10 DishonoredTask_Custom]
+m_Description="(Optional) Find Havelock or some clue to his plans"
+m_Status=""
+
+[Pub07_Loyalists:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Find Callista and Samuel's signal flare"
+m_Status=""
+
+[Pub07_Loyalists:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Use the flare launcher in Emily's Tower to signal Samuel"
+m_Status=""
+
+[Pub07_Loyalists:DishonoredTask_Custom_7 DishonoredTask_Custom]
+m_Description="Embark for Kingsparrow Island with Samuel"
+m_Status=""
+
+[Pub07_Loyalists:DishonoredTask_Custom_8 DishonoredTask_Custom]
+m_Description="Return to Samuel once you've learned Emily's location"
+m_Status=""
+
+[Pub07_Loyalists:DishonoredTask_Custom_9 DishonoredTask_Custom]
+m_Description="Search your room for anything left behind by Emily"
+m_Status=""
+
+[Pub_Outsider DishonoredObjective]
+m_Description="Recover the Runes (OBSOLETE?)"
+
+[Pub_RevengeAgainstDaud DishonoredObjective]
+m_Description="Revenge Against Daud (OBSOLETE?)"
+
+[Pub_RevengeAgainstDaud:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Go to your room and rest (OBSOLETE?)"
+m_Status=""
+
+[Pub_WeeperTime DishonoredObjective]
+m_Description="Learn About Weepers"
+
+[Pub_WeeperTime:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Talk to Admiral Havelock"
+m_Status=""
+
+[Pub_WeeperTime:DishonoredTask_Custom_6 DishonoredTask_Custom]
+m_Description="Investigate a disturbance in the sewers"
+m_Status=""
+
+[Pub_WeeperTime:DishonoredTask_Custom_7 DishonoredTask_Custom]
+m_Description="Leave the weepers in the sewer and report to Admiral Havelock"
+m_Status=""
+
+[Sleep_01 DishonoredObjective]
+m_Description="Retire to your bedroom. (OBSOLETE?)"
+
+[Sleep_01:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Retire to your bedroom and get some rest (OBSOLETE?)"
+m_Status=""
+
+[The_Lord_Regent DishonoredObjective]
+m_Description="The Lord Regent"
+
+[The_Lord_Regent:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Debrief with Lord Pendleton"
+m_Status=""
+
+[The_Lord_Regent:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Rest before going after the Lord Regent"
+m_Status=""
+
+[The_Lord_Regent:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Meet with Admiral Havelock"
+m_Status=""
+
+[The_Lord_Regent:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Travel with Samuel to Dunwall Tower"
+m_Status=""
+
+[The_Lord_Regent:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Board the boat at the dock"
+m_Status=""
+
+[The_Lord_Regent:DishonoredTask_Custom_5 DishonoredTask_Custom]
+m_Description="(Optional) Go find Emily"
+m_Status=""
+
+[The_Lord_Regent:DishonoredTask_Custom_6 DishonoredTask_Custom]
+m_Description="(Optional) Search the tower area for Emily"
+m_Status=""
+
+[The_Lord_Regent:DishonoredTask_Custom_7 DishonoredTask_Custom]
+m_Description="(Optional) Search the streets for Emily"
+m_Status=""
+
+[The_Lord_Regent:DishonoredTask_Custom_8 DishonoredTask_Custom]
+m_Description="(Optional) Search the pub for Emily"
+m_Status=""
+
+[The_Lord_Regent:DishonoredTask_Custom_9 DishonoredTask_Custom]
+m_Description="(Optional) Go get the note and package in your room"
+m_Status=""
+
+[The_Mad_Genius DishonoredObjective]
+m_Description="The Mad Genius"
+
+[The_Mad_Genius:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Find Lord Pendleton"
+m_Status=""
+
+[The_Mad_Genius:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Go and meet Havelock and Martin in the bar"
+m_Status=""
+
+[The_Mad_Genius:DishonoredTask_Custom_6 DishonoredTask_Custom]
+m_Description="Board Samuel's boat for Kaldwin's Bridge"
+m_Status=""
+
+[The_Rune DishonoredObjective]
+m_Description="(Optional) The Rune"
+
+[The_Rune:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Use the Heart to find the Rune near the Hound Pits Pub"
+m_Status=""
+

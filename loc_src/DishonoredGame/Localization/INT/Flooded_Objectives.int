@@ -1,0 +1,84 @@
+[Creating_a_Safe_Haven DishonoredObjective]
+m_Description="(Optional) Creating a Safe Haven"
+
+[Creating_a_Safe_Haven:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Disable the arc pylon in the back court"
+m_Status=""
+
+[Creating_a_Safe_Haven:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Keep Blake safe"
+m_Status=""
+
+[Creating_a_Safe_Haven:DishonoredTask_Custom_14 DishonoredTask_Custom]
+m_Description="Stand watch as the survivors move to the safe haven."
+m_Status=""
+
+[Creating_a_Safe_Haven:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="The tallboys and watchmen will attack any of the survivors on sight - keep them from harm"
+m_Status=""
+
+[Creating_a_Safe_Haven:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Go tell Blake that the coast is clear"
+m_Status=""
+
+[Flooded_Daud DishonoredObjective]
+m_Description="(Optional) An Assassin's Revenge"
+
+[Flooded_Daud:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="(Optional) (Nonlethal) Send Daud a message - steal the pouch from his belt, then leave him unharmed"
+m_Status=""
+
+[Flooded_Daud:DishonoredTask_Custom_6 DishonoredTask_Custom]
+m_Description="(Optional) Confront Daud and decide his fate"
+m_Status=""
+
+[Flooded_Daud:DishonoredTask_Custom_7 DishonoredTask_Custom]
+m_Description="(Optional) Exact your revenge on Daud - blood for blood"
+m_Status=""
+
+[Flooded_Gear DishonoredObjective]
+m_Description="(Optional) Tools of the Trade"
+
+[Flooded_Gear:DishonoredTask_Custom_11 DishonoredTask_Custom]
+m_Description="(Optional) Find a way inside the Refinery"
+m_Status=""
+
+[Flooded_Gear:DishonoredTask_Custom_13 DishonoredTask_Custom]
+m_Description="(Optional) Recover your gear"
+m_Status=""
+
+[Flooded_Gear:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="(Optional) Return to the Greaves Refinery, where your gear was dropped"
+m_Status=""
+
+[Flooded_Initial DishonoredObjective]
+m_Description="After the Flood"
+
+[Flooded_Initial:DishonoredTask_Custom_0 DishonoredTask_Custom]
+m_Description="Escape from imprisonment"
+m_Status=""
+
+[Flooded_Initial:DishonoredTask_Custom_1 DishonoredTask_Custom]
+m_Description="Find a way into Daud's territory"
+m_Status=""
+
+[Flooded_Initial:DishonoredTask_Custom_2 DishonoredTask_Custom]
+m_Description="Infiltrate the base and find Daud"
+m_Status=""
+
+[Flooded_Initial:DishonoredTask_Custom_3 DishonoredTask_Custom]
+m_Description="Steal Daud's key"
+m_Status=""
+
+[Flooded_Initial:DishonoredTask_Custom_4 DishonoredTask_Custom]
+m_Description="Use the tunnel under Daud's base"
+m_Status=""
+
+[Flooded_Initial:DishonoredTask_Custom_5 DishonoredTask_Custom]
+m_Description="Get through the quarantine wall and out of the Flooded District"
+m_Status=""
+
+[Flooded_Initial:DishonoredTask_Custom_6 DishonoredTask_Custom]
+m_Description="Return to Rudshore Waterfront and proceed to Daud's territory"
+m_Status=""
+
